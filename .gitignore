@@ -1,0 +1,9 @@
+# scratch run logs from Cooja headless runs (evidence kept in results/)
+cooja/*.log
+
+# stale early export (sinkhole-titled, superseded by the blackhole deck .pptx)
+RPL Security — Sinkhole Attack in Cooja.html
+
+# OS / editor noise
+Thumbs.db
+.DS_Store

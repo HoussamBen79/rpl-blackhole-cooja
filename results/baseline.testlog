@@ -1,0 +1,1974 @@
+Random seed: 123456
+=== RPL BLACKHOLE TEST START ===
+236000 id:5 [INFO: Main      ] Starting Contiki-NG-develop/v5.2-236-g839ecdc0b-dirty
+236000 id:5 [INFO: Main      ] - Routing: RPL Lite
+236000 id:5 [INFO: Main      ] - Net: sicslowpan
+236000 id:5 [INFO: Main      ] - MAC: CSMA
+236000 id:5 [INFO: Main      ] - 802.15.4 PANID: 0xabcd
+236000 id:5 [INFO: Main      ] - 802.15.4 Default channel: 26
+236000 id:5 [INFO: Main      ] Node ID: 5
+236000 id:5 [INFO: Main      ] Link-layer address: 0005.0005.0005.0005
+236000 id:5 [INFO: RPL       ] initializing
+236000 id:5 [INFO: Main      ] Tentative link-local IPv6 address: fe80::205:5:5:5
+348000 id:3 [INFO: Main      ] Starting Contiki-NG-develop/v5.2-236-g839ecdc0b-dirty
+348000 id:3 [INFO: Main      ] - Routing: RPL Lite
+348000 id:3 [INFO: Main      ] - Net: sicslowpan
+348000 id:3 [INFO: Main      ] - MAC: CSMA
+348000 id:3 [INFO: Main      ] - 802.15.4 PANID: 0xabcd
+348000 id:3 [INFO: Main      ] - 802.15.4 Default channel: 26
+348000 id:3 [INFO: Main      ] Node ID: 3
+348000 id:3 [INFO: Main      ] Link-layer address: 0003.0003.0003.0003
+348000 id:3 [INFO: RPL       ] initializing
+348000 id:3 [INFO: Main      ] Tentative link-local IPv6 address: fe80::203:3:3:3
+382000 id:1 [INFO: Main      ] Starting Contiki-NG-develop/v5.2-236-g839ecdc0b-dirty
+382000 id:1 [INFO: Main      ] - Routing: RPL Lite
+382000 id:1 [INFO: Main      ] - Net: sicslowpan
+382000 id:1 [INFO: Main      ] - MAC: CSMA
+382000 id:1 [INFO: Main      ] - 802.15.4 PANID: 0xabcd
+382000 id:1 [INFO: Main      ] - 802.15.4 Default channel: 26
+382000 id:1 [INFO: Main      ] Node ID: 1
+382000 id:1 [INFO: Main      ] Link-layer address: 0001.0001.0001.0001
+382000 id:1 [INFO: RPL       ] initializing
+382000 id:1 [INFO: Main      ] Tentative link-local IPv6 address: fe80::201:1:1:1
+382000 id:1 [INFO: RPL       ] IPv6 addresses:
+382000 id:1 [INFO: RPL       ] -- fd00::201:1:1:1
+382000 id:1 [INFO: RPL       ] -- fe80::201:1:1:1
+382000 id:1 [INFO: RPL       ] reset DIO timer (Init root)
+382000 id:1 [INFO: RPL       ] created DAG with instance ID 0, DAG ID fd00::201:1:1:1, rank 128
+382000 id:1 [INFO: RPL       ] created a new RPL DAG
+715000 id:4 [INFO: Main      ] Starting Contiki-NG-develop/v5.2-236-g839ecdc0b-dirty
+715000 id:4 [INFO: Main      ] - Routing: RPL Lite
+715000 id:4 [INFO: Main      ] - Net: sicslowpan
+715000 id:4 [INFO: Main      ] - MAC: CSMA
+715000 id:4 [INFO: Main      ] - 802.15.4 PANID: 0xabcd
+715000 id:4 [INFO: Main      ] - 802.15.4 Default channel: 26
+715000 id:4 [INFO: Main      ] Node ID: 4
+715000 id:4 [INFO: Main      ] Link-layer address: 0004.0004.0004.0004
+715000 id:4 [INFO: RPL       ] initializing
+715000 id:4 [INFO: Main      ] Tentative link-local IPv6 address: fe80::204:4:4:4
+899000 id:2 [INFO: Main      ] Starting Contiki-NG-develop/v5.2-236-g839ecdc0b-dirty
+899000 id:2 [INFO: Main      ] - Routing: RPL Lite
+899000 id:2 [INFO: Main      ] - Net: sicslowpan
+899000 id:2 [INFO: Main      ] - MAC: CSMA
+899000 id:2 [INFO: Main      ] - 802.15.4 PANID: 0xabcd
+899000 id:2 [INFO: Main      ] - 802.15.4 Default channel: 26
+899000 id:2 [INFO: Main      ] Node ID: 2
+899000 id:2 [INFO: Main      ] Link-layer address: 0002.0002.0002.0002
+899000 id:2 [INFO: RPL       ] initializing
+899000 id:2 [INFO: Main      ] Tentative link-local IPv6 address: fe80::202:2:2:2
+3030000 id:3 [INFO: App       ] Not reachable yet
+3487000 id:1 [INFO: RPL       ] sending a multicast-DIO with rank 128 to ff02::1a
+3499040 id:5 [INFO: RPL       ] received a multicast-DIO from fe80::201:1:1:1, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 128
+3499040 id:5 [INFO: RPL       ] adding global IP address fd00::205:5:5:5
+3499040 id:5 [INFO: RPL       ] reset MRHOF
+3499040 id:5 [INFO: RPL       ] initialized DAG with instance ID 0, DAG ID fd00::201:1:1:1, prexix fd00::/64, rank 65535
+3499040 id:5 [WARN: RPL       ] just joined, no parent yet, setting timer for leaving
+3499040 id:5 [INFO: RPL       ] refreshing lifetime
+3499040 id:5 [INFO: RPL       ] best parent is not fresh, schedule urgent probing to fe80::201:1:1:1
+3499040 id:2 [INFO: RPL       ] received a multicast-DIO from fe80::201:1:1:1, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 128
+3499040 id:2 [INFO: RPL       ] adding global IP address fd00::202:2:2:2
+3499040 id:2 [INFO: RPL       ] reset MRHOF
+3499040 id:2 [INFO: RPL       ] initialized DAG with instance ID 0, DAG ID fd00::201:1:1:1, prexix fd00::/64, rank 65535
+3499040 id:2 [WARN: RPL       ] just joined, no parent yet, setting timer for leaving
+3499040 id:2 [INFO: RPL       ] refreshing lifetime
+3499040 id:2 [INFO: RPL       ] best parent is not fresh, schedule urgent probing to fe80::201:1:1:1
+4263000 id:5 [INFO: RPL       ] probing fe80::201:1:1:1 (urgent) last tx 0 min ago
+4263000 id:5 [INFO: RPL       ] sending a unicast-DIO with rank 65535 to fe80::201:1:1:1
+4308296 id:1 [INFO: RPL       ] received a unicast-DIO from fe80::205:5:5:5, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 65535
+4308296 id:5 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 224
+4308296 id:5 [INFO: RPL       ] best parent is not fresh, schedule urgent probing to fe80::201:1:1:1
+4476000 id:2 [INFO: App       ] Not reachable yet
+5175000 id:2 [INFO: RPL       ] probing fe80::201:1:1:1 (urgent) last tx 0 min ago
+5175000 id:2 [INFO: RPL       ] sending a unicast-DIO with rank 65535 to fe80::201:1:1:1
+5185296 id:1 [INFO: RPL       ] received a unicast-DIO from fe80::202:2:2:2, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 65535
+5185296 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 281
+5185296 id:2 [INFO: RPL       ] best parent is not fresh, schedule urgent probing to fe80::201:1:1:1
+5315000 id:5 [INFO: App       ] Not reachable yet
+7104000 id:2 [INFO: RPL       ] probing fe80::201:1:1:1 (urgent) last tx 0 min ago
+7104000 id:2 [INFO: RPL       ] sending a unicast-DIO with rank 65535 to fe80::201:1:1:1
+7127296 id:1 [INFO: RPL       ] received a unicast-DIO from fe80::202:2:2:2, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 65535
+7127296 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 242
+7127296 id:2 [INFO: RPL       ] best parent is not fresh, schedule urgent probing to fe80::201:1:1:1
+7737000 id:5 [INFO: RPL       ] probing fe80::201:1:1:1 (urgent) last tx 0 min ago
+7737000 id:5 [INFO: RPL       ] sending a unicast-DIO with rank 65535 to fe80::201:1:1:1
+7763296 id:1 [INFO: RPL       ] received a unicast-DIO from fe80::205:5:5:5, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 65535
+7763296 id:5 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 200
+7763296 id:5 [INFO: RPL       ] best parent is not fresh, schedule urgent probing to fe80::201:1:1:1
+7828000 id:4 [INFO: App       ] Not reachable yet
+8829000 id:1 [INFO: RPL       ] sending a multicast-DIO with rank 128 to ff02::1a
+8856040 id:5 [INFO: RPL       ] received a multicast-DIO from fe80::201:1:1:1, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 128
+8856040 id:2 [INFO: RPL       ] received a multicast-DIO from fe80::201:1:1:1, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 128
+10971000 id:2 [INFO: RPL       ] probing fe80::201:1:1:1 (urgent) last tx 0 min ago
+10971000 id:2 [INFO: RPL       ] sending a unicast-DIO with rank 65535 to fe80::201:1:1:1
+11006296 id:1 [INFO: RPL       ] received a unicast-DIO from fe80::202:2:2:2, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 65535
+11006296 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 213
+11006296 id:2 [INFO: RPL       ] best parent is not fresh, schedule urgent probing to fe80::201:1:1:1
+11282000 id:5 [INFO: RPL       ] probing fe80::201:1:1:1 (urgent) last tx 0 min ago
+11282000 id:5 [INFO: RPL       ] sending a unicast-DIO with rank 65535 to fe80::201:1:1:1
+11311296 id:1 [INFO: RPL       ] received a unicast-DIO from fe80::205:5:5:5, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 65535
+11311296 id:5 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 182
+11311296 id:5 [INFO: RPL       ] best parent is not fresh, schedule urgent probing to fe80::201:1:1:1
+11959000 id:2 [INFO: RPL       ] probing fe80::201:1:1:1 (urgent) last tx 0 min ago
+11959000 id:2 [INFO: RPL       ] sending a unicast-DIO with rank 65535 to fe80::201:1:1:1
+11966296 id:1 [INFO: RPL       ] received a unicast-DIO from fe80::202:2:2:2, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 65535
+11966296 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 204
+11967296 id:2 [INFO: RPL       ] parent switch: (NULL IP addr) -> fe80::201:1:1:1
+11967296 id:2 [WARN: RPL       ] found parent: fe80::201:1:1:1, staying in DAG
+11967296 id:2 [INFO: RPL       ] nbr: own state, addr fd00::202:2:2:2, DAG state: joined, MOP 1 OCP 1 rank 332 max-rank 1356, dioint 0, nbr count 1 (Parent switch)
+11967296 id:2 [INFO: RPL       ] nbr: fe80::201:1:1:1  128,   204 =>   332 --  4 rbafp (last tx 0 min ago)
+11967296 id:2 [INFO: RPL       ] nbr: end of list
+12360000 id:5 [INFO: RPL       ] probing fe80::201:1:1:1 (urgent) last tx 0 min ago
+12360000 id:5 [INFO: RPL       ] sending a unicast-DIO with rank 65535 to fe80::201:1:1:1
+12376296 id:1 [INFO: RPL       ] received a unicast-DIO from fe80::205:5:5:5, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 65535
+12376296 id:5 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 176
+12376296 id:5 [INFO: RPL       ] parent switch: (NULL IP addr) -> fe80::201:1:1:1
+12376296 id:5 [WARN: RPL       ] found parent: fe80::201:1:1:1, staying in DAG
+12376296 id:5 [INFO: RPL       ] nbr: own state, addr fd00::205:5:5:5, DAG state: joined, MOP 1 OCP 1 rank 304 max-rank 1328, dioint 0, nbr count 1 (Parent switch)
+12376296 id:5 [INFO: RPL       ] nbr: fe80::201:1:1:1  128,   176 =>   304 --  4 rbafp (last tx 0 min ago)
+12376296 id:5 [INFO: RPL       ] nbr: end of list
+12741000 id:3 [INFO: App       ] Not reachable yet
+13877000 id:2 [INFO: App       ] Not reachable yet
+14650000 id:5 [INFO: RPL       ] sending a DAO seqno 241, tx count 1, lifetime 30, prefix fd00::205:5:5:5 to fd00::201:1:1:1, parent fe80::201:1:1:1
+14650000 id:5 [INFO: RPL       ] creating hop-by-hop option
+14678752 id:1 [INFO: RPL       ] ext hdr: packet from fd00::205:5:5:5 to fd00::201:1:1:1 going up, sender closer 0 (304 < 128), rank error 0, loop detected 0
+14678752 id:1 [INFO: RPL       ] received a DAO from fd00::205:5:5:5, seqno 241, lifetime 30, prefix fd00::205:5:5:5, prefix length 128, parent fd00::201:1:1:1 
+14678752 id:1 [INFO: RPL       ] sending a DAO-ACK seqno 241 to fd00::205:5:5:5 with status 0
+14678752 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::205:5:5:5 
+14678752 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+14678752 id:5 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 171
+14688408 id:5 [INFO: RPL       ] received a DAO-ACK with seqno 241 (241 241) and status 0 from fd00::201:1:1:1
+14688408 id:5 [INFO: RPL       ] reset DIO timer (Reachable)
+14688408 id:1 [INFO: RPL       ] packet sent to 0005.0005.0005.0005, status 0, tx 1, new link metric 224
+15837000 id:5 [INFO: App       ] Tx/Rx/MissedTx: 0/0/0
+15837000 id:5 [INFO: App       ] Sending request 0 to fd00::201:1:1:1
+15837000 id:5 [INFO: RPL       ] creating hop-by-hop option
+15855568 id:1 [INFO: RPL       ] ext hdr: packet from fd00::205:5:5:5 to fd00::201:1:1:1 going up, sender closer 0 (299 < 128), rank error 0, loop detected 0
+15855568 id:1 [INFO: App       ] Received request 'hello 0' from fd00::205:5:5:5
+15855568 id:1 [INFO: App       ] Sending response.
+15855568 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::205:5:5:5 
+15855568 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+15855568 id:5 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 166
+15869568 id:5 [INFO: App       ] Received response 'hello 0' from fd00::201:1:1:1
+15869568 id:1 [INFO: RPL       ] packet sent to 0005.0005.0005.0005, status 0, tx 1, new link metric 200
+16198000 id:2 [INFO: RPL       ] sending a DAO seqno 241, tx count 1, lifetime 30, prefix fd00::202:2:2:2 to fd00::201:1:1:1, parent fe80::201:1:1:1
+16198000 id:2 [INFO: RPL       ] creating hop-by-hop option
+16236752 id:1 [INFO: RPL       ] ext hdr: packet from fd00::202:2:2:2 to fd00::201:1:1:1 going up, sender closer 0 (332 < 128), rank error 0, loop detected 0
+16236752 id:1 [INFO: RPL       ] received a DAO from fd00::202:2:2:2, seqno 241, lifetime 30, prefix fd00::202:2:2:2, prefix length 128, parent fd00::201:1:1:1 
+16236752 id:1 [INFO: RPL       ] sending a DAO-ACK seqno 241 to fd00::202:2:2:2 with status 0
+16236752 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::202:2:2:2 
+16236752 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+16236752 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 196
+16270408 id:2 [INFO: RPL       ] received a DAO-ACK with seqno 241 (241 241) and status 0 from fd00::201:1:1:1
+16270408 id:2 [INFO: RPL       ] reset DIO timer (Reachable)
+16270408 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 281
+16663000 id:4 [INFO: RPL       ] sending a DIS to ff02::1a
+16681800 id:2 [INFO: RPL       ] received a DIS from fe80::204:4:4:4
+16681800 id:3 [WARN: RPL       ] dis_input: not in an instance yet, discard
+18174000 id:4 [INFO: App       ] Not reachable yet
+18474000 id:5 [INFO: RPL       ] sending a multicast-DIO with rank 294 to ff02::1a
+18506040 id:1 [INFO: RPL       ] received a multicast-DIO from fe80::205:5:5:5, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 294
+19321000 id:2 [INFO: RPL       ] sending a multicast-DIO with rank 324 to ff02::1a
+19340040 id:1 [INFO: RPL       ] received a multicast-DIO from fe80::202:2:2:2, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 324
+19340040 id:3 [INFO: RPL       ] received a multicast-DIO from fe80::202:2:2:2, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 324
+19340040 id:3 [INFO: RPL       ] adding global IP address fd00::203:3:3:3
+19340040 id:3 [INFO: RPL       ] reset MRHOF
+19340040 id:3 [INFO: RPL       ] initialized DAG with instance ID 0, DAG ID fd00::201:1:1:1, prexix fd00::/64, rank 65535
+19340040 id:3 [WARN: RPL       ] just joined, no parent yet, setting timer for leaving
+19340040 id:3 [INFO: RPL       ] refreshing lifetime
+19340040 id:3 [INFO: RPL       ] best parent is not fresh, schedule urgent probing to fe80::202:2:2:2
+19340040 id:4 [INFO: RPL       ] received a multicast-DIO from fe80::202:2:2:2, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 324
+19340040 id:4 [INFO: RPL       ] adding global IP address fd00::204:4:4:4
+19340040 id:4 [INFO: RPL       ] reset MRHOF
+19340040 id:4 [INFO: RPL       ] initialized DAG with instance ID 0, DAG ID fd00::201:1:1:1, prexix fd00::/64, rank 65535
+19340040 id:4 [WARN: RPL       ] just joined, no parent yet, setting timer for leaving
+19340040 id:4 [INFO: RPL       ] refreshing lifetime
+19340040 id:4 [INFO: RPL       ] best parent is not fresh, schedule urgent probing to fe80::202:2:2:2
+21916000 id:4 [INFO: RPL       ] probing fe80::202:2:2:2 (urgent) last tx 0 min ago
+21916000 id:4 [INFO: RPL       ] sending a unicast-DIO with rank 65535 to fe80::202:2:2:2
+21961296 id:2 [INFO: RPL       ] received a unicast-DIO from fe80::204:4:4:4, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 65535
+21961296 id:4 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 320
+21961296 id:4 [INFO: RPL       ] best parent is not fresh, schedule urgent probing to fe80::202:2:2:2
+22250000 id:3 [INFO: RPL       ] probing fe80::202:2:2:2 (urgent) last tx 0 min ago
+22250000 id:3 [INFO: RPL       ] sending a unicast-DIO with rank 65535 to fe80::202:2:2:2
+22274296 id:2 [INFO: RPL       ] received a unicast-DIO from fe80::203:3:3:3, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 65535
+22274296 id:3 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 281
+22274296 id:3 [INFO: RPL       ] best parent is not fresh, schedule urgent probing to fe80::202:2:2:2
+22374000 id:3 [INFO: App       ] Not reachable yet
+22453000 id:3 [INFO: RPL       ] probing fe80::202:2:2:2 (urgent) last tx 0 min ago
+22453000 id:3 [INFO: RPL       ] sending a unicast-DIO with rank 65535 to fe80::202:2:2:2
+22494296 id:2 [INFO: RPL       ] received a unicast-DIO from fe80::203:3:3:3, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 65535
+22494296 id:3 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 242
+22494296 id:3 [INFO: RPL       ] best parent is not fresh, schedule urgent probing to fe80::202:2:2:2
+23763000 id:5 [INFO: RPL       ] sending a multicast-DIO with rank 294 to ff02::1a
+23771040 id:1 [INFO: RPL       ] received a multicast-DIO from fe80::205:5:5:5, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 294
+24614000 id:2 [INFO: App       ] Tx/Rx/MissedTx: 0/0/0
+24614000 id:2 [INFO: App       ] Sending request 0 to fd00::201:1:1:1
+24614000 id:2 [INFO: RPL       ] creating hop-by-hop option
+24643568 id:1 [INFO: RPL       ] ext hdr: packet from fd00::202:2:2:2 to fd00::201:1:1:1 going up, sender closer 0 (324 < 128), rank error 0, loop detected 0
+24643568 id:1 [INFO: App       ] Received request 'hello 0' from fd00::202:2:2:2
+24643568 id:1 [INFO: App       ] Sending response.
+24643568 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::202:2:2:2 
+24643568 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+24643568 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 189
+24669568 id:2 [INFO: App       ] Received response 'hello 0' from fd00::201:1:1:1
+24669568 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 242
+25465000 id:3 [INFO: RPL       ] probing fe80::202:2:2:2 (urgent) last tx 0 min ago
+25465000 id:3 [INFO: RPL       ] sending a unicast-DIO with rank 65535 to fe80::202:2:2:2
+25482296 id:2 [INFO: RPL       ] received a unicast-DIO from fe80::203:3:3:3, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 65535
+25482296 id:3 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 213
+25482296 id:3 [INFO: RPL       ] best parent is not fresh, schedule urgent probing to fe80::202:2:2:2
+25791000 id:4 [INFO: RPL       ] probing fe80::202:2:2:2 (urgent) last tx 0 min ago
+25791000 id:4 [INFO: RPL       ] sending a unicast-DIO with rank 65535 to fe80::202:2:2:2
+25805296 id:2 [INFO: RPL       ] received a unicast-DIO from fe80::204:4:4:4, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 65535
+25805296 id:4 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 272
+25805296 id:4 [INFO: RPL       ] best parent is not fresh, schedule urgent probing to fe80::202:2:2:2
+26683000 id:4 [INFO: RPL       ] probing fe80::202:2:2:2 (urgent) last tx 0 min ago
+26683000 id:4 [INFO: RPL       ] sending a unicast-DIO with rank 65535 to fe80::202:2:2:2
+26699296 id:2 [INFO: RPL       ] received a unicast-DIO from fe80::204:4:4:4, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 65535
+26699296 id:4 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 236
+26699296 id:4 [INFO: RPL       ] best parent is not fresh, schedule urgent probing to fe80::202:2:2:2
+26704000 id:5 [INFO: App       ] Sending request 1 to fd00::201:1:1:1
+26704000 id:5 [INFO: RPL       ] creating hop-by-hop option
+26736568 id:1 [INFO: RPL       ] ext hdr: packet from fd00::205:5:5:5 to fd00::201:1:1:1 going up, sender closer 0 (294 < 128), rank error 0, loop detected 0
+26736568 id:1 [INFO: App       ] Received request 'hello 1' from fd00::205:5:5:5
+26736568 id:1 [INFO: App       ] Sending response.
+26736568 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::205:5:5:5 
+26736568 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+26736568 id:5 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 162
+26743568 id:5 [INFO: App       ] Received response 'hello 1' from fd00::201:1:1:1
+26743568 id:1 [INFO: RPL       ] packet sent to 0005.0005.0005.0005, status 0, tx 1, new link metric 182
+26877000 id:2 [INFO: RPL       ] sending a multicast-DIO with rank 317 to ff02::1a
+26898040 id:1 [INFO: RPL       ] received a multicast-DIO from fe80::202:2:2:2, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 317
+26898040 id:3 [INFO: RPL       ] received a multicast-DIO from fe80::202:2:2:2, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 317
+26898040 id:4 [INFO: RPL       ] received a multicast-DIO from fe80::202:2:2:2, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 317
+27540000 id:1 [INFO: RPL       ] sending a multicast-DIO with rank 128 to ff02::1a
+27545000 id:4 [INFO: App       ] Not reachable yet
+27547040 id:5 [INFO: RPL       ] received a multicast-DIO from fe80::201:1:1:1, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 128
+27547040 id:5 [INFO: RPL       ] refreshing lifetime
+27547040 id:2 [INFO: RPL       ] received a multicast-DIO from fe80::201:1:1:1, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 128
+27547040 id:2 [INFO: RPL       ] refreshing lifetime
+27966000 id:3 [INFO: RPL       ] sending a DIS to ff02::1a
+28009800 id:2 [INFO: RPL       ] received a DIS from fe80::203:3:3:3
+28009800 id:2 [INFO: RPL       ] reset DIO timer (Multicast DIS)
+28009800 id:4 [INFO: RPL       ] received a DIS from fe80::203:3:3:3
+28806000 id:3 [INFO: RPL       ] probing fe80::202:2:2:2 (urgent) last tx 0 min ago
+28806000 id:3 [INFO: RPL       ] sending a unicast-DIO with rank 65535 to fe80::202:2:2:2
+28844296 id:2 [INFO: RPL       ] received a unicast-DIO from fe80::203:3:3:3, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 65535
+28844296 id:3 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 204
+28844296 id:3 [INFO: RPL       ] parent switch: (NULL IP addr) -> fe80::202:2:2:2
+28844296 id:3 [WARN: RPL       ] found parent: fe80::202:2:2:2, staying in DAG
+28844296 id:3 [INFO: RPL       ] nbr: own state, addr fd00::203:3:3:3, DAG state: joined, MOP 1 OCP 1 rank 521 max-rank 1545, dioint 0, nbr count 1 (Parent switch)
+28844296 id:3 [INFO: RPL       ] nbr: fe80::202:2:2:2  317,   204 =>   521 --  4  bafp (last tx 0 min ago)
+28844296 id:3 [INFO: RPL       ] nbr: end of list
+30301000 id:4 [INFO: RPL       ] probing fe80::202:2:2:2 (urgent) last tx 0 min ago
+30301000 id:4 [INFO: RPL       ] sending a unicast-DIO with rank 65535 to fe80::202:2:2:2
+30346296 id:2 [INFO: RPL       ] received a unicast-DIO from fe80::204:4:4:4, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 65535
+30346296 id:4 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 225
+30346296 id:4 [INFO: RPL       ] parent switch: (NULL IP addr) -> fe80::202:2:2:2
+30346296 id:4 [WARN: RPL       ] found parent: fe80::202:2:2:2, staying in DAG
+30346296 id:4 [INFO: RPL       ] nbr: own state, addr fd00::204:4:4:4, DAG state: joined, MOP 1 OCP 1 rank 542 max-rank 1566, dioint 0, nbr count 1 (Parent switch)
+30346296 id:4 [INFO: RPL       ] nbr: fe80::202:2:2:2  317,   225 =>   542 --  4  bafp (last tx 0 min ago)
+30346296 id:4 [INFO: RPL       ] nbr: end of list
+31880000 id:3 [INFO: RPL       ] sending a DAO seqno 241, tx count 1, lifetime 30, prefix fd00::203:3:3:3 to fd00::201:1:1:1, parent fe80::202:2:2:2
+31880000 id:3 [INFO: RPL       ] creating hop-by-hop option
+31908008 id:2 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (521 < 317), rank error 0, loop detected 0
+31908008 id:3 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 196
+31951040 id:1 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (317 < 128), rank error 0, loop detected 0
+31951040 id:1 [INFO: RPL       ] received a DAO from fd00::203:3:3:3, seqno 241, lifetime 30, prefix fd00::203:3:3:3, prefix length 128, parent fd00::202:2:2:2 
+31951040 id:1 [INFO: RPL       ] sending a DAO-ACK seqno 241 to fd00::203:3:3:3 with status 0
+31951040 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::203:3:3:3 
+31951040 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+31951040 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+31951040 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 182
+31968664 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+31968664 id:2 [INFO: RPL       ] SRH next hop fd00::203:3:3:3
+31968664 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 213
+31984000 id:2 [INFO: RPL       ] sending a multicast-DIO with rank 310 to ff02::1a
+31992040 id:1 [INFO: RPL       ] received a multicast-DIO from fe80::202:2:2:2, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 310
+31992040 id:3 [INFO: RPL       ] received a multicast-DIO from fe80::202:2:2:2, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 310
+31992040 id:3 [INFO: RPL       ] refreshing lifetime
+31992040 id:4 [INFO: RPL       ] received a multicast-DIO from fe80::202:2:2:2, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 310
+31992040 id:4 [INFO: RPL       ] refreshing lifetime
+32007952 id:3 [INFO: RPL       ] received a DAO-ACK with seqno 241 (241 241) and status 0 from fd00::201:1:1:1
+32007952 id:3 [INFO: RPL       ] reset DIO timer (Reachable)
+32007952 id:2 [INFO: RPL       ] packet sent to 0003.0003.0003.0003, status 0, tx 1, new link metric 281
+32810000 id:4 [INFO: RPL       ] sending a DAO seqno 241, tx count 1, lifetime 30, prefix fd00::204:4:4:4 to fd00::201:1:1:1, parent fe80::202:2:2:2
+32810000 id:4 [INFO: RPL       ] creating hop-by-hop option
+32829008 id:2 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (535 < 310), rank error 0, loop detected 0
+32829008 id:4 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 215
+32858040 id:1 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (310 < 128), rank error 0, loop detected 0
+32858040 id:1 [INFO: RPL       ] received a DAO from fd00::204:4:4:4, seqno 241, lifetime 30, prefix fd00::204:4:4:4, prefix length 128, parent fd00::202:2:2:2 
+32858040 id:1 [INFO: RPL       ] sending a DAO-ACK seqno 241 to fd00::204:4:4:4 with status 0
+32858040 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::204:4:4:4 
+32858040 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+32858040 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+32858040 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 176
+32887664 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+32887664 id:2 [INFO: RPL       ] SRH next hop fd00::204:4:4:4
+32887664 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 204
+32908952 id:4 [INFO: RPL       ] received a DAO-ACK with seqno 241 (241 241) and status 0 from fd00::201:1:1:1
+32908952 id:4 [INFO: RPL       ] reset DIO timer (Reachable)
+32908952 id:2 [INFO: RPL       ] packet sent to 0004.0004.0004.0004, status 0, tx 1, new link metric 320
+33091000 id:3 [INFO: App       ] Tx/Rx/MissedTx: 0/0/0
+33091000 id:3 [INFO: App       ] Sending request 0 to fd00::201:1:1:1
+33091000 id:3 [INFO: RPL       ] creating hop-by-hop option
+33108824 id:2 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (506 < 304), rank error 0, loop detected 0
+33108824 id:3 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 189
+33120856 id:1 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (304 < 128), rank error 0, loop detected 0
+33120856 id:1 [INFO: App       ] Received request 'hello 0' from fd00::203:3:3:3
+33120856 id:1 [INFO: App       ] Sending response.
+33120856 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::203:3:3:3 
+33120856 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+33120856 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+33120856 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 171
+33136824 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+33136824 id:2 [INFO: RPL       ] SRH next hop fd00::203:3:3:3
+33136824 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 196
+33144112 id:3 [INFO: App       ] Received response 'hello 0' from fd00::201:1:1:1
+33144112 id:2 [INFO: RPL       ] packet sent to 0003.0003.0003.0003, status 0, tx 1, new link metric 242
+35531000 id:2 [INFO: App       ] Sending request 1 to fd00::201:1:1:1
+35531000 id:2 [INFO: RPL       ] creating hop-by-hop option
+35561568 id:1 [INFO: RPL       ] ext hdr: packet from fd00::202:2:2:2 to fd00::201:1:1:1 going up, sender closer 0 (299 < 128), rank error 0, loop detected 0
+35561568 id:1 [INFO: App       ] Received request 'hello 1' from fd00::202:2:2:2
+35561568 id:1 [INFO: App       ] Sending response.
+35561568 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::202:2:2:2 
+35561568 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+35561568 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 166
+35588568 id:2 [INFO: App       ] Received response 'hello 1' from fd00::201:1:1:1
+35588568 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 189
+35914000 id:3 [INFO: RPL       ] sending a multicast-DIO with rank 499 to ff02::1a
+35926000 id:5 [INFO: App       ] Sending request 2 to fd00::201:1:1:1
+35926000 id:5 [INFO: RPL       ] creating hop-by-hop option
+35927040 id:2 [INFO: RPL       ] received a multicast-DIO from fe80::203:3:3:3, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 499
+35927040 id:4 [INFO: RPL       ] received a multicast-DIO from fe80::203:3:3:3, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 499
+35940568 id:1 [INFO: RPL       ] ext hdr: packet from fd00::205:5:5:5 to fd00::201:1:1:1 going up, sender closer 0 (290 < 128), rank error 0, loop detected 0
+35940568 id:1 [INFO: App       ] Received request 'hello 2' from fd00::205:5:5:5
+35940568 id:1 [INFO: App       ] Sending response.
+35940568 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::205:5:5:5 
+35940568 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+35940568 id:5 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 158
+35969568 id:5 [INFO: App       ] Received response 'hello 2' from fd00::201:1:1:1
+35969568 id:1 [INFO: RPL       ] packet sent to 0005.0005.0005.0005, status 0, tx 1, new link metric 176
+36737000 id:4 [INFO: RPL       ] sending a multicast-DIO with rank 525 to ff02::1a
+36765040 id:2 [INFO: RPL       ] received a multicast-DIO from fe80::204:4:4:4, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 525
+36765040 id:3 [INFO: RPL       ] received a multicast-DIO from fe80::204:4:4:4, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 525
+37501000 id:4 [INFO: App       ] Tx/Rx/MissedTx: 0/0/0
+37501000 id:4 [INFO: App       ] Sending request 0 to fd00::201:1:1:1
+37501000 id:4 [INFO: RPL       ] creating hop-by-hop option
+37526824 id:2 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (525 < 294), rank error 0, loop detected 0
+37526824 id:4 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 206
+37538856 id:1 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (294 < 128), rank error 0, loop detected 0
+37538856 id:1 [INFO: App       ] Received request 'hello 0' from fd00::204:4:4:4
+37538856 id:1 [INFO: App       ] Sending response.
+37538856 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::204:4:4:4 
+37538856 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+37538856 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+37538856 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 162
+37544680 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+37544680 id:2 [INFO: RPL       ] SRH next hop fd00::204:4:4:4
+37544680 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 182
+37559112 id:4 [INFO: App       ] Received response 'hello 0' from fd00::201:1:1:1
+37559112 id:2 [INFO: RPL       ] packet sent to 0004.0004.0004.0004, status 0, tx 1, new link metric 272
+37960000 id:2 [INFO: RPL       ] sending a multicast-DIO with rank 290 to ff02::1a
+37994040 id:1 [INFO: RPL       ] received a multicast-DIO from fe80::202:2:2:2, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 290
+37994040 id:3 [INFO: RPL       ] received a multicast-DIO from fe80::202:2:2:2, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 290
+37994040 id:3 [INFO: RPL       ] refreshing lifetime
+37994040 id:4 [INFO: RPL       ] received a multicast-DIO from fe80::202:2:2:2, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 290
+37994040 id:4 [INFO: RPL       ] refreshing lifetime
+41012000 id:5 [INFO: RPL       ] sending a multicast-DIO with rank 286 to ff02::1a
+41018040 id:1 [INFO: RPL       ] received a multicast-DIO from fe80::205:5:5:5, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 286
+42473000 id:3 [INFO: App       ] Sending request 1 to fd00::201:1:1:1
+42473000 id:3 [INFO: RPL       ] creating hop-by-hop option
+42500824 id:2 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (479 < 290), rank error 0, loop detected 0
+42500824 id:3 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 182
+42509856 id:1 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (290 < 128), rank error 0, loop detected 0
+42509856 id:1 [INFO: App       ] Received request 'hello 1' from fd00::203:3:3:3
+42509856 id:1 [INFO: App       ] Sending response.
+42509856 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::203:3:3:3 
+42509856 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+42509856 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+42509856 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 158
+42537824 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+42537824 id:2 [INFO: RPL       ] SRH next hop fd00::203:3:3:3
+42537824 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 176
+42557112 id:3 [INFO: App       ] Received response 'hello 1' from fd00::201:1:1:1
+42557112 id:2 [INFO: RPL       ] packet sent to 0003.0003.0003.0003, status 0, tx 1, new link metric 213
+42760000 id:3 [INFO: RPL       ] sending a multicast-DIO with rank 472 to ff02::1a
+42798040 id:2 [INFO: RPL       ] received a multicast-DIO from fe80::203:3:3:3, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 472
+42798040 id:4 [INFO: RPL       ] received a multicast-DIO from fe80::203:3:3:3, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 472
+44129000 id:4 [INFO: RPL       ] sending a multicast-DIO with rank 496 to ff02::1a
+44139040 id:2 [INFO: RPL       ] received a multicast-DIO from fe80::204:4:4:4, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 496
+44139040 id:3 [INFO: RPL       ] received a multicast-DIO from fe80::204:4:4:4, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 496
+44642000 id:2 [INFO: App       ] Sending request 2 to fd00::201:1:1:1
+44642000 id:2 [INFO: RPL       ] creating hop-by-hop option
+44685568 id:1 [INFO: RPL       ] ext hdr: packet from fd00::202:2:2:2 to fd00::201:1:1:1 going up, sender closer 0 (286 < 128), rank error 0, loop detected 0
+44685568 id:1 [INFO: App       ] Received request 'hello 2' from fd00::202:2:2:2
+44685568 id:1 [INFO: App       ] Sending response.
+44685568 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::202:2:2:2 
+44685568 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+44685568 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 155
+44698568 id:2 [INFO: App       ] Received response 'hello 2' from fd00::201:1:1:1
+44698568 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 171
+46133000 id:5 [INFO: App       ] Sending request 3 to fd00::201:1:1:1
+46133000 id:5 [INFO: RPL       ] creating hop-by-hop option
+46174568 id:1 [INFO: RPL       ] ext hdr: packet from fd00::205:5:5:5 to fd00::201:1:1:1 going up, sender closer 0 (286 < 128), rank error 0, loop detected 0
+46174568 id:1 [INFO: App       ] Received request 'hello 3' from fd00::205:5:5:5
+46174568 id:1 [INFO: App       ] Sending response.
+46174568 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::205:5:5:5 
+46174568 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+46174568 id:5 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 155
+46180136 id:5 [INFO: App       ] Received response 'hello 3' from fd00::201:1:1:1
+46180136 id:1 [INFO: RPL       ] packet sent to 0005.0005.0005.0005, status 0, tx 1, new link metric 171
+46654000 id:4 [INFO: App       ] Sending request 1 to fd00::201:1:1:1
+46654000 id:4 [INFO: RPL       ] creating hop-by-hop option
+46667824 id:2 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (496 < 283), rank error 0, loop detected 0
+46667824 id:4 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 198
+46690856 id:1 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (283 < 128), rank error 0, loop detected 0
+46690856 id:1 [INFO: App       ] Received request 'hello 1' from fd00::204:4:4:4
+46690856 id:1 [INFO: App       ] Sending response.
+46690856 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::204:4:4:4 
+46690856 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+46690856 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+46690856 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 152
+46707824 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+46707824 id:2 [INFO: RPL       ] SRH next hop fd00::204:4:4:4
+46707824 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 166
+46753112 id:4 [INFO: App       ] Received response 'hello 1' from fd00::201:1:1:1
+46753112 id:2 [INFO: RPL       ] packet sent to 0004.0004.0004.0004, status 0, tx 1, new link metric 236
+47368000 id:1 [INFO: RPL       ] sending a multicast-DIO with rank 128 to ff02::1a
+47376040 id:5 [INFO: RPL       ] received a multicast-DIO from fe80::201:1:1:1, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 128
+47376040 id:5 [INFO: RPL       ] refreshing lifetime
+47376040 id:2 [INFO: RPL       ] received a multicast-DIO from fe80::201:1:1:1, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 128
+47376040 id:2 [INFO: RPL       ] refreshing lifetime
+49643000 id:2 [INFO: RPL       ] sending a multicast-DIO with rank 280 to ff02::1a
+49653040 id:1 [INFO: RPL       ] received a multicast-DIO from fe80::202:2:2:2, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 280
+49653040 id:3 [INFO: RPL       ] received a multicast-DIO from fe80::202:2:2:2, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 280
+49653040 id:3 [INFO: RPL       ] refreshing lifetime
+49653040 id:4 [INFO: RPL       ] received a multicast-DIO from fe80::202:2:2:2, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 280
+49653040 id:4 [INFO: RPL       ] refreshing lifetime
+51794000 id:3 [INFO: App       ] Sending request 2 to fd00::201:1:1:1
+51794000 id:3 [INFO: RPL       ] creating hop-by-hop option
+51808824 id:2 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (462 < 280), rank error 0, loop detected 0
+51808824 id:3 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 176
+51821856 id:1 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (280 < 128), rank error 0, loop detected 0
+51821856 id:1 [INFO: App       ] Received request 'hello 2' from fd00::203:3:3:3
+51821856 id:1 [INFO: App       ] Sending response.
+51821856 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::203:3:3:3 
+51821856 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+51821856 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+51821856 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 149
+51830824 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+51830824 id:2 [INFO: RPL       ] SRH next hop fd00::203:3:3:3
+51830824 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 162
+51863112 id:3 [INFO: App       ] Received response 'hello 2' from fd00::201:1:1:1
+51863112 id:2 [INFO: RPL       ] packet sent to 0003.0003.0003.0003, status 0, tx 1, new link metric 204
+54217000 id:3 [INFO: RPL       ] sending a multicast-DIO with rank 456 to ff02::1a
+54238040 id:2 [INFO: RPL       ] received a multicast-DIO from fe80::203:3:3:3, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 456
+54238040 id:4 [INFO: RPL       ] received a multicast-DIO from fe80::203:3:3:3, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 456
+55220000 id:5 [INFO: App       ] Sending request 4 to fd00::201:1:1:1
+55220000 id:5 [INFO: RPL       ] creating hop-by-hop option
+55239568 id:1 [INFO: RPL       ] ext hdr: packet from fd00::205:5:5:5 to fd00::201:1:1:1 going up, sender closer 0 (283 < 128), rank error 0, loop detected 0
+55239568 id:1 [INFO: App       ] Received request 'hello 4' from fd00::205:5:5:5
+55239568 id:1 [INFO: App       ] Sending response.
+55239568 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::205:5:5:5 
+55239568 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+55239568 id:5 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 152
+55256568 id:5 [INFO: App       ] Received response 'hello 4' from fd00::201:1:1:1
+55256568 id:1 [INFO: RPL       ] packet sent to 0005.0005.0005.0005, status 0, tx 1, new link metric 166
+55455000 id:2 [INFO: App       ] Sending request 3 to fd00::201:1:1:1
+55455000 id:2 [INFO: RPL       ] creating hop-by-hop option
+55464568 id:1 [INFO: RPL       ] ext hdr: packet from fd00::202:2:2:2 to fd00::201:1:1:1 going up, sender closer 0 (277 < 128), rank error 0, loop detected 0
+55464568 id:1 [INFO: App       ] Received request 'hello 3' from fd00::202:2:2:2
+55464568 id:1 [INFO: App       ] Sending response.
+55464568 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::202:2:2:2 
+55464568 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+55464568 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 146
+55509568 id:2 [INFO: App       ] Received response 'hello 3' from fd00::201:1:1:1
+55509568 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 158
+55785000 id:4 [INFO: App       ] Sending request 2 to fd00::201:1:1:1
+55785000 id:4 [INFO: RPL       ] creating hop-by-hop option
+55809824 id:2 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (478 < 274), rank error 0, loop detected 0
+55809824 id:4 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 191
+55815680 id:1 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (274 < 128), rank error 0, loop detected 0
+55815680 id:1 [INFO: App       ] Received request 'hello 2' from fd00::204:4:4:4
+55815680 id:1 [INFO: App       ] Sending response.
+55815680 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::204:4:4:4 
+55815680 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+55815680 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+55815680 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 144
+55821824 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+55821824 id:2 [INFO: RPL       ] SRH next hop fd00::204:4:4:4
+55821824 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 155
+55856112 id:4 [INFO: App       ] Received response 'hello 2' from fd00::201:1:1:1
+55856112 id:2 [INFO: RPL       ] packet sent to 0004.0004.0004.0004, status 0, tx 1, new link metric 225
+60236000 id:5 [INFO: RPL       ] nbr: own state, addr fd00::205:5:5:5, DAG state: reachable, MOP 1 OCP 1 rank 280 max-rank 1304, dioint 15, nbr count 1 (Periodic)
+60236000 id:5 [INFO: RPL       ] nbr: fe80::201:1:1:1  128,   152 =>   280 -- 10 rbafp (last tx 0 min ago)
+60236000 id:5 [INFO: RPL       ] nbr: end of list
+60348000 id:3 [INFO: RPL       ] nbr: own state, addr fd00::203:3:3:3, DAG state: reachable, MOP 1 OCP 1 rank 456 max-rank 1480, dioint 14, nbr count 2 (Periodic)
+60348000 id:3 [INFO: RPL       ] nbr: fe80::204:4:4:4  496,   256 =>   752 --  0   a   (no tx)
+60348000 id:3 [INFO: RPL       ] nbr: fe80::202:2:2:2  280,   176 =>   456 --  8  bafp (last tx 0 min ago)
+60348000 id:3 [INFO: RPL       ] nbr: end of list
+60382000 id:1 [INFO: RPL       ] nbr: own state, addr fd00::201:1:1:1, DAG state: reachable, MOP 1 OCP 1 rank 128 max-rank 65535, dioint 15, nbr count 2 (Periodic)
+60382000 id:1 [INFO: RPL       ] nbr: fe80::205:5:5:5  286,   166 =>   452 --  6   af  (last tx 0 min ago)
+60382000 id:1 [INFO: RPL       ] nbr: fe80::202:2:2:2  280,   155 =>   435 -- 13  baf  (last tx 0 min ago)
+60382000 id:1 [INFO: RPL       ] nbr: end of list
+60382000 id:1 [INFO: RPL       ] links: 5 routing links in total (Periodic)
+60382000 id:1 [INFO: RPL       ] links: fd00::201:1:1:1  (DODAG root) (lifetime: infinite)
+60382000 id:1 [INFO: RPL       ] links: fd00::205:5:5:5  to fd00::201:1:1:1 (lifetime: 1740 seconds)
+60382000 id:1 [INFO: RPL       ] links: fd00::202:2:2:2  to fd00::201:1:1:1 (lifetime: 1740 seconds)
+60382000 id:1 [INFO: RPL       ] links: fd00::203:3:3:3  to fd00::202:2:2:2 (lifetime: 1740 seconds)
+60382000 id:1 [INFO: RPL       ] links: fd00::204:4:4:4  to fd00::202:2:2:2 (lifetime: 1740 seconds)
+60382000 id:1 [INFO: RPL       ] links: end of list
+60657000 id:4 [INFO: RPL       ] sending a multicast-DIO with rank 471 to ff02::1a
+60673040 id:2 [INFO: RPL       ] received a multicast-DIO from fe80::204:4:4:4, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 471
+60673040 id:3 [INFO: RPL       ] received a multicast-DIO from fe80::204:4:4:4, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 471
+60715000 id:4 [INFO: RPL       ] nbr: own state, addr fd00::204:4:4:4, DAG state: reachable, MOP 1 OCP 1 rank 471 max-rank 1495, dioint 14, nbr count 2 (Periodic)
+60715000 id:4 [INFO: RPL       ] nbr: fe80::202:2:2:2  280,   191 =>   471 --  8  bafp (last tx 0 min ago)
+60715000 id:4 [INFO: RPL       ] nbr: fe80::203:3:3:3  456,   256 =>   712 --  0   a   (no tx)
+60715000 id:4 [INFO: RPL       ] nbr: end of list
+60899000 id:2 [INFO: RPL       ] nbr: own state, addr fd00::202:2:2:2, DAG state: reachable, MOP 1 OCP 1 rank 272 max-rank 1296, dioint 15, nbr count 3 (Periodic)
+60899000 id:2 [INFO: RPL       ] nbr: fe80::201:1:1:1  128,   144 =>   272 -- 16 rbafp (last tx 0 min ago)
+60899000 id:2 [INFO: RPL       ] nbr: fe80::204:4:4:4  471,   225 =>   696 --  4   af  (last tx 0 min ago)
+60899000 id:2 [INFO: RPL       ] nbr: fe80::203:3:3:3  456,   204 =>   660 --  4   af  (last tx 0 min ago)
+60899000 id:2 [INFO: RPL       ] nbr: end of list
+61283000 id:3 [INFO: App       ] Sending request 3 to fd00::201:1:1:1
+61283000 id:3 [INFO: RPL       ] creating hop-by-hop option
+61298824 id:2 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (456 < 272), rank error 0, loop detected 0
+61298824 id:3 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 171
+61342856 id:1 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (272 < 128), rank error 0, loop detected 0
+61342856 id:1 [INFO: App       ] Received request 'hello 3' from fd00::203:3:3:3
+61342856 id:1 [INFO: App       ] Sending response.
+61342856 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::203:3:3:3 
+61342856 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+61342856 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+61342856 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 142
+61369824 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+61369824 id:2 [INFO: RPL       ] SRH next hop fd00::203:3:3:3
+61369824 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 152
+61401112 id:3 [INFO: App       ] Received response 'hello 3' from fd00::201:1:1:1
+61401112 id:2 [INFO: RPL       ] packet sent to 0003.0003.0003.0003, status 0, tx 1, new link metric 196
+64328000 id:5 [INFO: App       ] Sending request 5 to fd00::201:1:1:1
+64328000 id:5 [INFO: RPL       ] creating hop-by-hop option
+64333568 id:1 [INFO: RPL       ] ext hdr: packet from fd00::205:5:5:5 to fd00::201:1:1:1 going up, sender closer 0 (280 < 128), rank error 0, loop detected 0
+64333568 id:1 [INFO: App       ] Received request 'hello 5' from fd00::205:5:5:5
+64333568 id:1 [INFO: App       ] Sending response.
+64333568 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::205:5:5:5 
+64333568 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+64333568 id:5 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 149
+64369568 id:5 [INFO: App       ] Received response 'hello 5' from fd00::201:1:1:1
+64369568 id:1 [INFO: RPL       ] packet sent to 0005.0005.0005.0005, status 0, tx 1, new link metric 162
+65077000 id:2 [INFO: App       ] Sending request 4 to fd00::201:1:1:1
+65077000 id:2 [INFO: RPL       ] creating hop-by-hop option
+65100568 id:1 [INFO: RPL       ] ext hdr: packet from fd00::202:2:2:2 to fd00::201:1:1:1 going up, sender closer 0 (270 < 128), rank error 0, loop detected 0
+65100568 id:1 [INFO: App       ] Received request 'hello 4' from fd00::202:2:2:2
+65100568 id:1 [INFO: App       ] Sending response.
+65100568 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::202:2:2:2 
+65100568 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+65100568 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 140
+65129568 id:2 [INFO: App       ] Received response 'hello 4' from fd00::201:1:1:1
+65129568 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 149
+66497000 id:4 [INFO: App       ] Sending request 3 to fd00::201:1:1:1
+66497000 id:4 [INFO: RPL       ] creating hop-by-hop option
+66542824 id:2 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (471 < 268), rank error 0, loop detected 0
+66542824 id:4 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 184
+66550856 id:1 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (268 < 128), rank error 0, loop detected 0
+66550856 id:1 [INFO: App       ] Received request 'hello 3' from fd00::204:4:4:4
+66550856 id:1 [INFO: App       ] Sending response.
+66550856 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::204:4:4:4 
+66550856 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+66550856 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+66550856 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 138
+66556824 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+66556824 id:2 [INFO: RPL       ] SRH next hop fd00::204:4:4:4
+66556824 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 146
+66567112 id:4 [INFO: App       ] Received response 'hello 3' from fd00::201:1:1:1
+66567112 id:2 [INFO: RPL       ] packet sent to 0004.0004.0004.0004, status 0, tx 1, new link metric 215
+70395000 id:5 [INFO: RPL       ] sending a multicast-DIO with rank 277 to ff02::1a
+70433040 id:1 [INFO: RPL       ] received a multicast-DIO from fe80::205:5:5:5, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 277
+71181000 id:3 [INFO: App       ] Sending request 4 to fd00::201:1:1:1
+71181000 id:3 [INFO: RPL       ] creating hop-by-hop option
+71224824 id:2 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (451 < 266), rank error 0, loop detected 0
+71224824 id:3 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 166
+71252856 id:1 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (266 < 128), rank error 0, loop detected 0
+71252856 id:1 [INFO: App       ] Received request 'hello 4' from fd00::203:3:3:3
+71252856 id:1 [INFO: App       ] Sending response.
+71252856 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::203:3:3:3 
+71252856 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+71252856 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+71252856 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 137
+71258680 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+71258680 id:2 [INFO: RPL       ] SRH next hop fd00::203:3:3:3
+71258680 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 144
+71265112 id:3 [INFO: App       ] Received response 'hello 4' from fd00::201:1:1:1
+71265112 id:2 [INFO: RPL       ] packet sent to 0003.0003.0003.0003, status 0, tx 1, new link metric 189
+74205000 id:2 [INFO: App       ] Sending request 5 to fd00::201:1:1:1
+74205000 id:2 [INFO: RPL       ] creating hop-by-hop option
+74224568 id:1 [INFO: RPL       ] ext hdr: packet from fd00::202:2:2:2 to fd00::201:1:1:1 going up, sender closer 0 (265 < 128), rank error 0, loop detected 0
+74224568 id:1 [INFO: App       ] Received request 'hello 5' from fd00::202:2:2:2
+74224568 id:1 [INFO: App       ] Sending response.
+74224568 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::202:2:2:2 
+74224568 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+74224568 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 136
+74264568 id:2 [INFO: App       ] Received response 'hello 5' from fd00::201:1:1:1
+74264568 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 142
+74637000 id:5 [INFO: App       ] Sending request 6 to fd00::201:1:1:1
+74637000 id:5 [INFO: RPL       ] creating hop-by-hop option
+74656568 id:1 [INFO: RPL       ] ext hdr: packet from fd00::205:5:5:5 to fd00::201:1:1:1 going up, sender closer 0 (277 < 128), rank error 0, loop detected 0
+74656568 id:1 [INFO: App       ] Received request 'hello 6' from fd00::205:5:5:5
+74656568 id:1 [INFO: App       ] Sending response.
+74656568 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::205:5:5:5 
+74656568 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+74656568 id:5 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 146
+74666568 id:5 [INFO: App       ] Received response 'hello 6' from fd00::201:1:1:1
+74666568 id:1 [INFO: RPL       ] packet sent to 0005.0005.0005.0005, status 0, tx 1, new link metric 158
+76342000 id:4 [INFO: App       ] Sending request 4 to fd00::201:1:1:1
+76342000 id:4 [INFO: RPL       ] creating hop-by-hop option
+76351824 id:2 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (464 < 264), rank error 0, loop detected 0
+76351824 id:4 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 178
+76366856 id:1 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (264 < 128), rank error 0, loop detected 0
+76366856 id:1 [INFO: App       ] Received request 'hello 4' from fd00::204:4:4:4
+76366856 id:1 [INFO: App       ] Sending response.
+76366856 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::204:4:4:4 
+76366856 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+76366856 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+76366856 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 135
+76401824 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+76401824 id:2 [INFO: RPL       ] SRH next hop fd00::204:4:4:4
+76401824 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 140
+76409112 id:4 [INFO: App       ] Received response 'hello 4' from fd00::201:1:1:1
+76409112 id:2 [INFO: RPL       ] packet sent to 0004.0004.0004.0004, status 0, tx 1, new link metric 206
+78006000 id:3 [INFO: RPL       ] sending a multicast-DIO with rank 446 to ff02::1a
+78050040 id:2 [INFO: RPL       ] received a multicast-DIO from fe80::203:3:3:3, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 446
+78050040 id:4 [INFO: RPL       ] received a multicast-DIO from fe80::203:3:3:3, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 446
+81135000 id:3 [INFO: App       ] Sending request 5 to fd00::201:1:1:1
+81135000 id:3 [INFO: RPL       ] creating hop-by-hop option
+81172824 id:2 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (446 < 263), rank error 0, loop detected 0
+81172824 id:3 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 162
+81215856 id:1 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (263 < 128), rank error 0, loop detected 0
+81215856 id:1 [INFO: App       ] Received request 'hello 5' from fd00::203:3:3:3
+81215856 id:1 [INFO: App       ] Sending response.
+81215856 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::203:3:3:3 
+81215856 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+81215856 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+81215856 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 134
+81242824 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+81242824 id:2 [INFO: RPL       ] SRH next hop fd00::203:3:3:3
+81242824 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 138
+81280112 id:3 [INFO: App       ] Received response 'hello 5' from fd00::201:1:1:1
+81280112 id:2 [INFO: RPL       ] packet sent to 0003.0003.0003.0003, status 0, tx 1, new link metric 182
+84365000 id:2 [INFO: App       ] Sending request 6 to fd00::201:1:1:1
+84365000 id:2 [INFO: RPL       ] creating hop-by-hop option
+84377568 id:1 [INFO: RPL       ] ext hdr: packet from fd00::202:2:2:2 to fd00::201:1:1:1 going up, sender closer 0 (262 < 128), rank error 0, loop detected 0
+84377568 id:1 [INFO: App       ] Received request 'hello 6' from fd00::202:2:2:2
+84377568 id:1 [INFO: App       ] Sending response.
+84377568 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::202:2:2:2 
+84377568 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+84377568 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 133
+84383136 id:2 [INFO: App       ] Received response 'hello 6' from fd00::201:1:1:1
+84383136 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 137
+84459000 id:2 [INFO: RPL       ] sending a multicast-DIO with rank 261 to ff02::1a
+84496040 id:1 [INFO: RPL       ] received a multicast-DIO from fe80::202:2:2:2, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 261
+84496040 id:3 [INFO: RPL       ] received a multicast-DIO from fe80::202:2:2:2, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 261
+84496040 id:3 [INFO: RPL       ] refreshing lifetime
+84496040 id:4 [INFO: RPL       ] received a multicast-DIO from fe80::202:2:2:2, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 261
+84496040 id:4 [INFO: RPL       ] refreshing lifetime
+84762000 id:5 [INFO: App       ] Sending request 7 to fd00::201:1:1:1
+84762000 id:5 [INFO: RPL       ] creating hop-by-hop option
+84791568 id:1 [INFO: RPL       ] ext hdr: packet from fd00::205:5:5:5 to fd00::201:1:1:1 going up, sender closer 0 (274 < 128), rank error 0, loop detected 0
+84791568 id:1 [INFO: App       ] Received request 'hello 7' from fd00::205:5:5:5
+84791568 id:1 [INFO: App       ] Sending response.
+84791568 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::205:5:5:5 
+84791568 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+84791568 id:5 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 144
+84813568 id:5 [INFO: App       ] Received response 'hello 7' from fd00::201:1:1:1
+84813568 id:1 [INFO: RPL       ] packet sent to 0005.0005.0005.0005, status 0, tx 1, new link metric 155
+85520000 id:4 [INFO: App       ] Sending request 5 to fd00::201:1:1:1
+85520000 id:4 [INFO: RPL       ] creating hop-by-hop option
+85555824 id:2 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (439 < 261), rank error 0, loop detected 0
+85555824 id:4 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 173
+85566856 id:1 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (261 < 128), rank error 0, loop detected 0
+85566856 id:1 [INFO: App       ] Received request 'hello 5' from fd00::204:4:4:4
+85566856 id:1 [INFO: App       ] Sending response.
+85566856 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::204:4:4:4 
+85566856 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+85566856 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+85566856 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 132
+85605824 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+85605824 id:2 [INFO: RPL       ] SRH next hop fd00::204:4:4:4
+85605824 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 136
+85623000 id:4 [INFO: RPL       ] sending a multicast-DIO with rank 434 to ff02::1a
+85631040 id:2 [INFO: RPL       ] received a multicast-DIO from fe80::204:4:4:4, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 434
+85631040 id:3 [INFO: RPL       ] received a multicast-DIO from fe80::204:4:4:4, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 434
+85715112 id:4 [INFO: App       ] Received response 'hello 5' from fd00::201:1:1:1
+85715112 id:2 [INFO: RPL       ] packet sent to 0004.0004.0004.0004, status 0, tx 1, new link metric 198
+92016000 id:3 [INFO: App       ] Sending request 6 to fd00::201:1:1:1
+92016000 id:3 [INFO: RPL       ] creating hop-by-hop option
+92036824 id:2 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (423 < 260), rank error 0, loop detected 0
+92036824 id:3 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 158
+92053856 id:1 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (260 < 128), rank error 0, loop detected 0
+92053856 id:1 [INFO: App       ] Received request 'hello 6' from fd00::203:3:3:3
+92053856 id:1 [INFO: App       ] Sending response.
+92053856 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::203:3:3:3 
+92053856 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+92053856 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+92053856 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 131
+92068824 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+92068824 id:2 [INFO: RPL       ] SRH next hop fd00::203:3:3:3
+92068824 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 135
+92096112 id:3 [INFO: App       ] Received response 'hello 6' from fd00::201:1:1:1
+92096112 id:2 [INFO: RPL       ] packet sent to 0003.0003.0003.0003, status 0, tx 1, new link metric 176
+94362000 id:2 [INFO: App       ] Sending request 7 to fd00::201:1:1:1
+94362000 id:2 [INFO: RPL       ] creating hop-by-hop option
+94370568 id:1 [INFO: RPL       ] ext hdr: packet from fd00::202:2:2:2 to fd00::201:1:1:1 going up, sender closer 0 (259 < 128), rank error 0, loop detected 0
+94370568 id:1 [INFO: App       ] Received request 'hello 7' from fd00::202:2:2:2
+94370568 id:1 [INFO: App       ] Sending response.
+94370568 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::202:2:2:2 
+94370568 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+94370568 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 130
+94410568 id:2 [INFO: App       ] Received response 'hello 7' from fd00::201:1:1:1
+94410568 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 134
+94693000 id:5 [INFO: App       ] Sending request 8 to fd00::201:1:1:1
+94693000 id:5 [INFO: RPL       ] creating hop-by-hop option
+94704568 id:1 [INFO: RPL       ] ext hdr: packet from fd00::205:5:5:5 to fd00::201:1:1:1 going up, sender closer 0 (272 < 128), rank error 0, loop detected 0
+94704568 id:1 [INFO: App       ] Received request 'hello 8' from fd00::205:5:5:5
+94704568 id:1 [INFO: App       ] Sending response.
+94704568 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::205:5:5:5 
+94704568 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+94704568 id:5 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 142
+94715568 id:5 [INFO: App       ] Received response 'hello 8' from fd00::201:1:1:1
+94715568 id:1 [INFO: RPL       ] packet sent to 0005.0005.0005.0005, status 0, tx 1, new link metric 152
+94999000 id:4 [INFO: App       ] Sending request 6 to fd00::201:1:1:1
+94999000 id:4 [INFO: RPL       ] creating hop-by-hop option
+95040824 id:2 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (434 < 258), rank error 0, loop detected 0
+95040824 id:4 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 168
+95079856 id:1 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (258 < 128), rank error 0, loop detected 0
+95079856 id:1 [INFO: App       ] Received request 'hello 6' from fd00::204:4:4:4
+95079856 id:1 [INFO: App       ] Sending response.
+95079856 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::204:4:4:4 
+95079856 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+95079856 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+95079856 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 129
+95089824 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+95089824 id:2 [INFO: RPL       ] SRH next hop fd00::204:4:4:4
+95089824 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 133
+95102112 id:4 [INFO: App       ] Received response 'hello 6' from fd00::201:1:1:1
+95102112 id:2 [INFO: RPL       ] packet sent to 0004.0004.0004.0004, status 0, tx 1, new link metric 191
+101981000 id:3 [INFO: App       ] Sending request 7 to fd00::201:1:1:1
+101981000 id:3 [INFO: RPL       ] creating hop-by-hop option
+102015824 id:2 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (419 < 257), rank error 0, loop detected 0
+102015824 id:3 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 155
+102042856 id:1 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (257 < 128), rank error 0, loop detected 0
+102042856 id:1 [INFO: App       ] Received request 'hello 7' from fd00::203:3:3:3
+102042856 id:1 [INFO: App       ] Sending response.
+102042856 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::203:3:3:3 
+102042856 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+102042856 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+102042856 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+102082824 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+102082824 id:2 [INFO: RPL       ] SRH next hop fd00::203:3:3:3
+102082824 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 132
+102090112 id:3 [INFO: App       ] Received response 'hello 7' from fd00::201:1:1:1
+102090112 id:2 [INFO: RPL       ] packet sent to 0003.0003.0003.0003, status 0, tx 1, new link metric 171
+103802000 id:5 [INFO: App       ] Sending request 9 to fd00::201:1:1:1
+103802000 id:5 [INFO: RPL       ] creating hop-by-hop option
+103847568 id:1 [INFO: RPL       ] ext hdr: packet from fd00::205:5:5:5 to fd00::201:1:1:1 going up, sender closer 0 (270 < 128), rank error 0, loop detected 0
+103847568 id:1 [INFO: App       ] Received request 'hello 9' from fd00::205:5:5:5
+103847568 id:1 [INFO: App       ] Sending response.
+103847568 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::205:5:5:5 
+103847568 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+103847568 id:5 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 140
+103859568 id:5 [INFO: App       ] Received response 'hello 9' from fd00::201:1:1:1
+103859568 id:1 [INFO: RPL       ] packet sent to 0005.0005.0005.0005, status 0, tx 1, new link metric 149
+104076000 id:2 [INFO: App       ] Sending request 8 to fd00::201:1:1:1
+104076000 id:2 [INFO: RPL       ] creating hop-by-hop option
+104097568 id:1 [INFO: RPL       ] ext hdr: packet from fd00::202:2:2:2 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+104097568 id:1 [INFO: App       ] Received request 'hello 8' from fd00::202:2:2:2
+104097568 id:1 [INFO: App       ] Sending response.
+104097568 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::202:2:2:2 
+104097568 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+104097568 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+104130568 id:2 [INFO: App       ] Received response 'hello 8' from fd00::201:1:1:1
+104130568 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 131
+104962000 id:4 [INFO: App       ] Sending request 7 to fd00::201:1:1:1
+104962000 id:4 [INFO: RPL       ] creating hop-by-hop option
+104989824 id:2 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (429 < 256), rank error 0, loop detected 0
+104989824 id:4 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 164
+105019856 id:1 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+105019856 id:1 [INFO: App       ] Received request 'hello 7' from fd00::204:4:4:4
+105019856 id:1 [INFO: App       ] Sending response.
+105019856 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::204:4:4:4 
+105019856 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+105019856 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+105019856 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+105025680 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+105025680 id:2 [INFO: RPL       ] SRH next hop fd00::204:4:4:4
+105025680 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 130
+105058112 id:4 [INFO: App       ] Received response 'hello 7' from fd00::201:1:1:1
+105058112 id:2 [INFO: RPL       ] packet sent to 0004.0004.0004.0004, status 0, tx 1, new link metric 184
+107202000 id:5 [INFO: RPL       ] no neighbor needs probing
+108774000 id:2 [INFO: RPL       ] no neighbor needs probing
+109058000 id:1 [INFO: RPL       ] sending a multicast-DIO with rank 128 to ff02::1a
+109082040 id:5 [INFO: RPL       ] received a multicast-DIO from fe80::201:1:1:1, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 128
+109082040 id:5 [INFO: RPL       ] refreshing lifetime
+109082040 id:2 [INFO: RPL       ] received a multicast-DIO from fe80::201:1:1:1, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 128
+109082040 id:2 [INFO: RPL       ] refreshing lifetime
+111285000 id:4 [INFO: RPL       ] probing fe80::203:3:3:3  last tx 1 min ago
+111285000 id:4 [INFO: RPL       ] sending a unicast-DIO with rank 425 to fe80::203:3:3:3
+111324296 id:3 [INFO: RPL       ] received a unicast-DIO from fe80::204:4:4:4, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 425
+111324296 id:4 [INFO: RPL       ] packet sent to 0003.0003.0003.0003, status 0, tx 1, new link metric 224
+111327000 id:3 [INFO: App       ] Sending request 8 to fd00::201:1:1:1
+111327000 id:3 [INFO: RPL       ] creating hop-by-hop option
+111362824 id:2 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (416 < 256), rank error 0, loop detected 0
+111362824 id:3 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 152
+111369856 id:1 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+111369856 id:1 [INFO: App       ] Received request 'hello 8' from fd00::203:3:3:3
+111369856 id:1 [INFO: App       ] Sending response.
+111369856 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::203:3:3:3 
+111369856 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+111369856 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+111369856 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+111409824 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+111409824 id:2 [INFO: RPL       ] SRH next hop fd00::203:3:3:3
+111409824 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 129
+111449112 id:3 [INFO: App       ] Received response 'hello 8' from fd00::201:1:1:1
+111449112 id:2 [INFO: RPL       ] packet sent to 0003.0003.0003.0003, status 0, tx 1, new link metric 166
+114471000 id:5 [INFO: App       ] Tx/Rx/MissedTx: 10/10/0
+114471000 id:5 [INFO: App       ] Sending request 10 to fd00::201:1:1:1
+114471000 id:5 [INFO: RPL       ] creating hop-by-hop option
+114484600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::205:5:5:5 to fd00::201:1:1:1 going up, sender closer 0 (268 < 128), rank error 0, loop detected 0
+114484600 id:1 [INFO: App       ] Received request 'hello 10' from fd00::205:5:5:5
+114484600 id:1 [INFO: App       ] Sending response.
+114484600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::205:5:5:5 
+114484600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+114484600 id:5 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 138
+114510600 id:5 [INFO: App       ] Received response 'hello 10' from fd00::201:1:1:1
+114510600 id:1 [INFO: RPL       ] packet sent to 0005.0005.0005.0005, status 0, tx 1, new link metric 146
+114910000 id:2 [INFO: App       ] Sending request 9 to fd00::201:1:1:1
+114910000 id:2 [INFO: RPL       ] creating hop-by-hop option
+114946568 id:1 [INFO: RPL       ] ext hdr: packet from fd00::202:2:2:2 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+114946568 id:1 [INFO: App       ] Received request 'hello 9' from fd00::202:2:2:2
+114946568 id:1 [INFO: App       ] Sending response.
+114946568 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::202:2:2:2 
+114946568 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+114946568 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+114968568 id:2 [INFO: App       ] Received response 'hello 9' from fd00::201:1:1:1
+114968568 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+115798000 id:4 [INFO: App       ] Sending request 8 to fd00::201:1:1:1
+115798000 id:4 [INFO: RPL       ] creating hop-by-hop option
+115833824 id:2 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (425 < 256), rank error 0, loop detected 0
+115833824 id:4 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 160
+115864856 id:1 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+115864856 id:1 [INFO: App       ] Received request 'hello 8' from fd00::204:4:4:4
+115864856 id:1 [INFO: App       ] Sending response.
+115864856 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::204:4:4:4 
+115864856 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+115864856 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+115864856 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+115893824 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+115893824 id:2 [INFO: RPL       ] SRH next hop fd00::204:4:4:4
+115893824 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+115899936 id:4 [INFO: App       ] Received response 'hello 8' from fd00::201:1:1:1
+115899936 id:2 [INFO: RPL       ] packet sent to 0004.0004.0004.0004, status 0, tx 1, new link metric 178
+120236000 id:5 [INFO: RPL       ] nbr: own state, addr fd00::205:5:5:5, DAG state: reachable, MOP 1 OCP 1 rank 266 max-rank 1290, dioint 16, nbr count 1 (Periodic)
+120236000 id:5 [INFO: RPL       ] nbr: fe80::201:1:1:1  128,   138 =>   266 -- 16 rbafp (last tx 0 min ago)
+120236000 id:5 [INFO: RPL       ] nbr: end of list
+120348000 id:3 [INFO: RPL       ] nbr: own state, addr fd00::203:3:3:3, DAG state: reachable, MOP 1 OCP 1 rank 413 max-rank 1437, dioint 16, nbr count 2 (Periodic)
+120348000 id:3 [INFO: RPL       ] nbr: fe80::204:4:4:4  425,   256 =>   681 --  0   a   (no tx)
+120348000 id:3 [INFO: RPL       ] nbr: fe80::202:2:2:2  261,   152 =>   413 -- 14  bafp (last tx 0 min ago)
+120348000 id:3 [INFO: RPL       ] nbr: end of list
+120382000 id:1 [INFO: RPL       ] nbr: own state, addr fd00::201:1:1:1, DAG state: reachable, MOP 1 OCP 1 rank 128 max-rank 65535, dioint 16, nbr count 2 (Periodic)
+120382000 id:1 [INFO: RPL       ] nbr: fe80::205:5:5:5  277,   146 =>   423 -- 12   af  (last tx 0 min ago)
+120382000 id:1 [INFO: RPL       ] nbr: fe80::202:2:2:2  261,   128 =>   389 -- 16  baf  (last tx 0 min ago)
+120382000 id:1 [INFO: RPL       ] nbr: end of list
+120382000 id:1 [INFO: RPL       ] links: 5 routing links in total (Periodic)
+120382000 id:1 [INFO: RPL       ] links: fd00::201:1:1:1  (DODAG root) (lifetime: infinite)
+120382000 id:1 [INFO: RPL       ] links: fd00::205:5:5:5  to fd00::201:1:1:1 (lifetime: 1680 seconds)
+120382000 id:1 [INFO: RPL       ] links: fd00::202:2:2:2  to fd00::201:1:1:1 (lifetime: 1680 seconds)
+120382000 id:1 [INFO: RPL       ] links: fd00::203:3:3:3  to fd00::202:2:2:2 (lifetime: 1680 seconds)
+120382000 id:1 [INFO: RPL       ] links: fd00::204:4:4:4  to fd00::202:2:2:2 (lifetime: 1680 seconds)
+120382000 id:1 [INFO: RPL       ] links: end of list
+120715000 id:4 [INFO: RPL       ] nbr: own state, addr fd00::204:4:4:4, DAG state: reachable, MOP 1 OCP 1 rank 421 max-rank 1445, dioint 16, nbr count 2 (Periodic)
+120715000 id:4 [INFO: RPL       ] nbr: fe80::202:2:2:2  261,   160 =>   421 -- 14  bafp (last tx 0 min ago)
+120715000 id:4 [INFO: RPL       ] nbr: fe80::203:3:3:3  446,   224 =>   670 --  1   a   (last tx 0 min ago)
+120715000 id:4 [INFO: RPL       ] nbr: end of list
+120899000 id:2 [INFO: RPL       ] nbr: own state, addr fd00::202:2:2:2, DAG state: reachable, MOP 1 OCP 1 rank 256 max-rank 1280, dioint 16, nbr count 3 (Periodic)
+120899000 id:2 [INFO: RPL       ] nbr: fe80::201:1:1:1  128,   128 =>   256 -- 16 rbafp (last tx 0 min ago)
+120899000 id:2 [INFO: RPL       ] nbr: fe80::204:4:4:4  434,   178 =>   612 -- 10   af  (last tx 0 min ago)
+120899000 id:2 [INFO: RPL       ] nbr: fe80::203:3:3:3  446,   166 =>   612 -- 10   af  (last tx 0 min ago)
+120899000 id:2 [INFO: RPL       ] nbr: end of list
+121679000 id:3 [INFO: App       ] Sending request 9 to fd00::201:1:1:1
+121679000 id:3 [INFO: RPL       ] creating hop-by-hop option
+121703824 id:2 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (413 < 256), rank error 0, loop detected 0
+121703824 id:3 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 149
+121740856 id:1 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+121740856 id:1 [INFO: App       ] Received request 'hello 9' from fd00::203:3:3:3
+121740856 id:1 [INFO: App       ] Sending response.
+121740856 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::203:3:3:3 
+121740856 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+121740856 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+121740856 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+121748824 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+121748824 id:2 [INFO: RPL       ] SRH next hop fd00::203:3:3:3
+121748824 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+121755112 id:3 [INFO: App       ] Received response 'hello 9' from fd00::201:1:1:1
+121755112 id:2 [INFO: RPL       ] packet sent to 0003.0003.0003.0003, status 0, tx 1, new link metric 162
+124765000 id:5 [INFO: App       ] Sending request 11 to fd00::201:1:1:1
+124765000 id:5 [INFO: RPL       ] creating hop-by-hop option
+124772600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::205:5:5:5 to fd00::201:1:1:1 going up, sender closer 0 (266 < 128), rank error 0, loop detected 0
+124772600 id:1 [INFO: App       ] Received request 'hello 11' from fd00::205:5:5:5
+124772600 id:1 [INFO: App       ] Sending response.
+124772600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::205:5:5:5 
+124772600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+124772600 id:5 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 137
+124811600 id:5 [INFO: App       ] Received response 'hello 11' from fd00::201:1:1:1
+124811600 id:1 [INFO: RPL       ] packet sent to 0005.0005.0005.0005, status 0, tx 1, new link metric 144
+125648000 id:4 [INFO: App       ] Sending request 9 to fd00::201:1:1:1
+125648000 id:4 [INFO: RPL       ] creating hop-by-hop option
+125677824 id:2 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (421 < 256), rank error 0, loop detected 0
+125677824 id:4 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 156
+125693000 id:2 [INFO: App       ] Tx/Rx/MissedTx: 10/10/0
+125693000 id:2 [INFO: App       ] Sending request 10 to fd00::201:1:1:1
+125693000 id:2 [INFO: RPL       ] creating hop-by-hop option
+125721856 id:1 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+125721856 id:1 [INFO: App       ] Received request 'hello 9' from fd00::204:4:4:4
+125721856 id:1 [INFO: App       ] Sending response.
+125721856 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::204:4:4:4 
+125721856 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+125721856 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+125721856 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+125743600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::202:2:2:2 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+125743600 id:1 [INFO: App       ] Received request 'hello 10' from fd00::202:2:2:2
+125743600 id:1 [INFO: App       ] Sending response.
+125743600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::202:2:2:2 
+125743600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+125743600 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+125758824 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+125758824 id:2 [INFO: RPL       ] SRH next hop fd00::204:4:4:4
+125758824 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+125770112 id:4 [INFO: App       ] Received response 'hello 9' from fd00::201:1:1:1
+125770112 id:2 [INFO: RPL       ] packet sent to 0004.0004.0004.0004, status 0, tx 1, new link metric 173
+125784600 id:2 [INFO: App       ] Received response 'hello 10' from fd00::201:1:1:1
+125784600 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+129225000 id:3 [INFO: RPL       ] probing fe80::204:4:4:4  last tx 2 min ago
+129225000 id:3 [INFO: RPL       ] sending a unicast-DIO with rank 410 to fe80::204:4:4:4
+129248296 id:4 [INFO: RPL       ] received a unicast-DIO from fe80::203:3:3:3, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 410
+129248296 id:3 [INFO: RPL       ] packet sent to 0004.0004.0004.0004, status 0, tx 1, new link metric 224
+132063000 id:3 [INFO: App       ] Tx/Rx/MissedTx: 10/10/0
+132063000 id:3 [INFO: App       ] Sending request 10 to fd00::201:1:1:1
+132063000 id:3 [INFO: RPL       ] creating hop-by-hop option
+132101856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (410 < 256), rank error 0, loop detected 0
+132101856 id:3 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 146
+132146888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+132146888 id:1 [INFO: App       ] Received request 'hello 10' from fd00::203:3:3:3
+132146888 id:1 [INFO: App       ] Sending response.
+132146888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::203:3:3:3 
+132146888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+132146888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+132146888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+132158856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+132158856 id:2 [INFO: RPL       ] SRH next hop fd00::203:3:3:3
+132158856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+132187144 id:3 [INFO: App       ] Received response 'hello 10' from fd00::201:1:1:1
+132187144 id:2 [INFO: RPL       ] packet sent to 0003.0003.0003.0003, status 0, tx 1, new link metric 158
+134716000 id:4 [INFO: App       ] Tx/Rx/MissedTx: 10/10/0
+134716000 id:4 [INFO: App       ] Sending request 10 to fd00::201:1:1:1
+134716000 id:4 [INFO: RPL       ] creating hop-by-hop option
+134758856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (417 < 256), rank error 0, loop detected 0
+134758856 id:4 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 153
+134779888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+134779888 id:1 [INFO: App       ] Received request 'hello 10' from fd00::204:4:4:4
+134779888 id:1 [INFO: App       ] Sending response.
+134779888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::204:4:4:4 
+134779888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+134779888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+134779888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+134780000 id:5 [INFO: RPL       ] sending a multicast-DIO with rank 265 to ff02::1a
+134797040 id:1 [INFO: RPL       ] received a multicast-DIO from fe80::205:5:5:5, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 265
+134805856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+134805856 id:2 [INFO: RPL       ] SRH next hop fd00::204:4:4:4
+134805856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+134817144 id:4 [INFO: App       ] Received response 'hello 10' from fd00::201:1:1:1
+134817144 id:2 [INFO: RPL       ] packet sent to 0004.0004.0004.0004, status 0, tx 1, new link metric 168
+134995000 id:5 [INFO: App       ] Sending request 12 to fd00::201:1:1:1
+134995000 id:5 [INFO: RPL       ] creating hop-by-hop option
+135029600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::205:5:5:5 to fd00::201:1:1:1 going up, sender closer 0 (265 < 128), rank error 0, loop detected 0
+135029600 id:1 [INFO: App       ] Received request 'hello 12' from fd00::205:5:5:5
+135029600 id:1 [INFO: App       ] Sending response.
+135029600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::205:5:5:5 
+135029600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+135029600 id:5 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 136
+135054600 id:5 [INFO: App       ] Received response 'hello 12' from fd00::201:1:1:1
+135054600 id:1 [INFO: RPL       ] packet sent to 0005.0005.0005.0005, status 0, tx 1, new link metric 142
+136596000 id:2 [INFO: App       ] Sending request 11 to fd00::201:1:1:1
+136596000 id:2 [INFO: RPL       ] creating hop-by-hop option
+136614600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::202:2:2:2 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+136614600 id:1 [INFO: App       ] Received request 'hello 11' from fd00::202:2:2:2
+136614600 id:1 [INFO: App       ] Sending response.
+136614600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::202:2:2:2 
+136614600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+136614600 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+136627600 id:2 [INFO: App       ] Received response 'hello 11' from fd00::201:1:1:1
+136627600 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+141579000 id:3 [INFO: App       ] Sending request 11 to fd00::201:1:1:1
+141579000 id:3 [INFO: RPL       ] creating hop-by-hop option
+141615856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (407 < 256), rank error 0, loop detected 0
+141615856 id:3 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 144
+141633888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+141633888 id:1 [INFO: App       ] Received request 'hello 11' from fd00::203:3:3:3
+141633888 id:1 [INFO: App       ] Sending response.
+141633888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::203:3:3:3 
+141633888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+141633888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+141633888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+141641856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+141641856 id:2 [INFO: RPL       ] SRH next hop fd00::203:3:3:3
+141641856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+141660144 id:3 [INFO: App       ] Received response 'hello 11' from fd00::201:1:1:1
+141660144 id:2 [INFO: RPL       ] packet sent to 0003.0003.0003.0003, status 0, tx 1, new link metric 155
+144415000 id:4 [INFO: App       ] Sending request 11 to fd00::201:1:1:1
+144415000 id:4 [INFO: RPL       ] creating hop-by-hop option
+144435856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (414 < 256), rank error 0, loop detected 0
+144435856 id:4 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 150
+144442888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+144442888 id:1 [INFO: App       ] Received request 'hello 11' from fd00::204:4:4:4
+144442888 id:1 [INFO: App       ] Sending response.
+144442888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::204:4:4:4 
+144442888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+144442888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+144442888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+144454856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+144454856 id:2 [INFO: RPL       ] SRH next hop fd00::204:4:4:4
+144454856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+144497144 id:4 [INFO: App       ] Received response 'hello 11' from fd00::201:1:1:1
+144497144 id:2 [INFO: RPL       ] packet sent to 0004.0004.0004.0004, status 0, tx 1, new link metric 164
+145628000 id:5 [INFO: App       ] Sending request 13 to fd00::201:1:1:1
+145628000 id:5 [INFO: RPL       ] creating hop-by-hop option
+145650600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::205:5:5:5 to fd00::201:1:1:1 going up, sender closer 0 (264 < 128), rank error 0, loop detected 0
+145650600 id:1 [INFO: App       ] Received request 'hello 13' from fd00::205:5:5:5
+145650600 id:1 [INFO: App       ] Sending response.
+145650600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::205:5:5:5 
+145650600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+145650600 id:5 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 135
+145656200 id:5 [INFO: App       ] Received response 'hello 13' from fd00::201:1:1:1
+145656200 id:1 [INFO: RPL       ] packet sent to 0005.0005.0005.0005, status 0, tx 1, new link metric 140
+146230000 id:2 [INFO: RPL       ] sending a multicast-DIO with rank 256 to ff02::1a
+146276040 id:1 [INFO: RPL       ] received a multicast-DIO from fe80::202:2:2:2, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 256
+146276040 id:3 [INFO: RPL       ] received a multicast-DIO from fe80::202:2:2:2, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 256
+146276040 id:3 [INFO: RPL       ] refreshing lifetime
+146276040 id:4 [INFO: RPL       ] received a multicast-DIO from fe80::202:2:2:2, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 256
+146276040 id:4 [INFO: RPL       ] refreshing lifetime
+146844000 id:2 [INFO: App       ] Sending request 12 to fd00::201:1:1:1
+146844000 id:2 [INFO: RPL       ] creating hop-by-hop option
+146872600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::202:2:2:2 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+146872600 id:1 [INFO: App       ] Received request 'hello 12' from fd00::202:2:2:2
+146872600 id:1 [INFO: App       ] Sending response.
+146872600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::202:2:2:2 
+146872600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+146872600 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+146902600 id:2 [INFO: App       ] Received response 'hello 12' from fd00::201:1:1:1
+146902600 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+151394000 id:3 [INFO: App       ] Sending request 12 to fd00::201:1:1:1
+151394000 id:3 [INFO: RPL       ] creating hop-by-hop option
+151399856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (400 < 256), rank error 0, loop detected 0
+151399856 id:3 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 142
+151438888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+151438888 id:1 [INFO: App       ] Received request 'hello 12' from fd00::203:3:3:3
+151438888 id:1 [INFO: App       ] Sending response.
+151438888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::203:3:3:3 
+151438888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+151438888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+151438888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+151480856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+151480856 id:2 [INFO: RPL       ] SRH next hop fd00::203:3:3:3
+151480856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+151507144 id:3 [INFO: App       ] Received response 'hello 12' from fd00::201:1:1:1
+151507144 id:2 [INFO: RPL       ] packet sent to 0003.0003.0003.0003, status 0, tx 1, new link metric 152
+154883000 id:4 [INFO: App       ] Sending request 12 to fd00::201:1:1:1
+154883000 id:4 [INFO: RPL       ] creating hop-by-hop option
+154911856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (406 < 256), rank error 0, loop detected 0
+154911856 id:4 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 147
+154955888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+154955888 id:1 [INFO: App       ] Received request 'hello 12' from fd00::204:4:4:4
+154955888 id:1 [INFO: App       ] Sending response.
+154955888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::204:4:4:4 
+154955888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+154955888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+154955888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+154984856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+154984856 id:2 [INFO: RPL       ] SRH next hop fd00::204:4:4:4
+154984856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+155023144 id:4 [INFO: App       ] Received response 'hello 12' from fd00::201:1:1:1
+155023144 id:2 [INFO: RPL       ] packet sent to 0004.0004.0004.0004, status 0, tx 1, new link metric 160
+156218000 id:5 [INFO: App       ] Sending request 14 to fd00::201:1:1:1
+156218000 id:5 [INFO: RPL       ] creating hop-by-hop option
+156233600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::205:5:5:5 to fd00::201:1:1:1 going up, sender closer 0 (263 < 128), rank error 0, loop detected 0
+156233600 id:1 [INFO: App       ] Received request 'hello 14' from fd00::205:5:5:5
+156233600 id:1 [INFO: App       ] Sending response.
+156233600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::205:5:5:5 
+156233600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+156233600 id:5 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 134
+156275600 id:5 [INFO: App       ] Received response 'hello 14' from fd00::201:1:1:1
+156275600 id:1 [INFO: RPL       ] packet sent to 0005.0005.0005.0005, status 0, tx 1, new link metric 138
+156911000 id:2 [INFO: App       ] Sending request 13 to fd00::201:1:1:1
+156911000 id:2 [INFO: RPL       ] creating hop-by-hop option
+156918600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::202:2:2:2 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+156918600 id:1 [INFO: App       ] Received request 'hello 13' from fd00::202:2:2:2
+156918600 id:1 [INFO: App       ] Sending response.
+156918600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::202:2:2:2 
+156918600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+156918600 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+156958600 id:2 [INFO: App       ] Received response 'hello 13' from fd00::201:1:1:1
+156958600 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+157236000 id:3 [INFO: RPL       ] sending a multicast-DIO with rank 398 to ff02::1a
+157260040 id:2 [INFO: RPL       ] received a multicast-DIO from fe80::203:3:3:3, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 398
+157260040 id:4 [INFO: RPL       ] received a multicast-DIO from fe80::203:3:3:3, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 398
+157766000 id:4 [INFO: RPL       ] sending a multicast-DIO with rank 403 to ff02::1a
+157799040 id:2 [INFO: RPL       ] received a multicast-DIO from fe80::204:4:4:4, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 403
+157799040 id:3 [INFO: RPL       ] received a multicast-DIO from fe80::204:4:4:4, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 403
+161185000 id:3 [INFO: App       ] Sending request 13 to fd00::201:1:1:1
+161185000 id:3 [INFO: RPL       ] creating hop-by-hop option
+161199856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (398 < 256), rank error 0, loop detected 0
+161199856 id:3 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 140
+161232888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+161232888 id:1 [INFO: App       ] Received request 'hello 13' from fd00::203:3:3:3
+161232888 id:1 [INFO: App       ] Sending response.
+161232888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::203:3:3:3 
+161232888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+161232888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+161232888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+161247856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+161247856 id:2 [INFO: RPL       ] SRH next hop fd00::203:3:3:3
+161247856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+161267144 id:3 [INFO: App       ] Received response 'hello 13' from fd00::201:1:1:1
+161267144 id:2 [INFO: RPL       ] packet sent to 0003.0003.0003.0003, status 0, tx 1, new link metric 149
+164895000 id:4 [INFO: App       ] Sending request 13 to fd00::201:1:1:1
+164895000 id:4 [INFO: RPL       ] creating hop-by-hop option
+164919856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (403 < 256), rank error 0, loop detected 0
+164919856 id:4 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 145
+164930888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+164930888 id:1 [INFO: App       ] Received request 'hello 13' from fd00::204:4:4:4
+164930888 id:1 [INFO: App       ] Sending response.
+164930888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::204:4:4:4 
+164930888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+164930888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+164930888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+164937856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+164937856 id:2 [INFO: RPL       ] SRH next hop fd00::204:4:4:4
+164937856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+164944144 id:4 [INFO: App       ] Received response 'hello 13' from fd00::201:1:1:1
+164944144 id:2 [INFO: RPL       ] packet sent to 0004.0004.0004.0004, status 0, tx 1, new link metric 156
+166607000 id:2 [INFO: App       ] Sending request 14 to fd00::201:1:1:1
+166607000 id:2 [INFO: RPL       ] creating hop-by-hop option
+166642600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::202:2:2:2 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+166642600 id:1 [INFO: App       ] Received request 'hello 14' from fd00::202:2:2:2
+166642600 id:1 [INFO: App       ] Sending response.
+166642600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::202:2:2:2 
+166642600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+166642600 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+166678600 id:2 [INFO: App       ] Received response 'hello 14' from fd00::201:1:1:1
+166678600 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+166851000 id:5 [INFO: App       ] Sending request 15 to fd00::201:1:1:1
+166851000 id:5 [INFO: RPL       ] creating hop-by-hop option
+166868600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::205:5:5:5 to fd00::201:1:1:1 going up, sender closer 0 (262 < 128), rank error 0, loop detected 0
+166868600 id:1 [INFO: App       ] Received request 'hello 15' from fd00::205:5:5:5
+166868600 id:1 [INFO: App       ] Sending response.
+166868600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::205:5:5:5 
+166868600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+166868600 id:5 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 133
+166904600 id:5 [INFO: App       ] Received response 'hello 15' from fd00::201:1:1:1
+166904600 id:1 [INFO: RPL       ] packet sent to 0005.0005.0005.0005, status 0, tx 1, new link metric 137
+170802000 id:4 [INFO: RPL       ] probing fe80::203:3:3:3  last tx 0 min ago
+170802000 id:4 [INFO: RPL       ] sending a unicast-DIO with rank 401 to fe80::203:3:3:3
+170821296 id:3 [INFO: RPL       ] received a unicast-DIO from fe80::204:4:4:4, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 401
+170821296 id:4 [INFO: RPL       ] packet sent to 0003.0003.0003.0003, status 0, tx 1, new link metric 200
+170965000 id:3 [INFO: App       ] Sending request 14 to fd00::201:1:1:1
+170965000 id:3 [INFO: RPL       ] creating hop-by-hop option
+171004856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (396 < 256), rank error 0, loop detected 0
+171004856 id:3 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 138
+171017888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+171017888 id:1 [INFO: App       ] Received request 'hello 14' from fd00::203:3:3:3
+171017888 id:1 [INFO: App       ] Sending response.
+171017888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::203:3:3:3 
+171017888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+171017888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+171017888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+171024856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+171024856 id:2 [INFO: RPL       ] SRH next hop fd00::203:3:3:3
+171024856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+171031000 id:3 [INFO: App       ] Received response 'hello 14' from fd00::201:1:1:1
+171031000 id:2 [INFO: RPL       ] packet sent to 0003.0003.0003.0003, status 0, tx 1, new link metric 146
+171421000 id:5 [INFO: RPL       ] no neighbor needs probing
+174117000 id:4 [INFO: App       ] Sending request 14 to fd00::201:1:1:1
+174117000 id:4 [INFO: RPL       ] creating hop-by-hop option
+174127856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (401 < 256), rank error 0, loop detected 0
+174127856 id:4 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 143
+174146888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+174146888 id:1 [INFO: App       ] Received request 'hello 14' from fd00::204:4:4:4
+174146888 id:1 [INFO: App       ] Sending response.
+174146888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::204:4:4:4 
+174146888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+174146888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+174146888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+174170856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+174170856 id:2 [INFO: RPL       ] SRH next hop fd00::204:4:4:4
+174170856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+174180144 id:4 [INFO: App       ] Received response 'hello 14' from fd00::201:1:1:1
+174180144 id:2 [INFO: RPL       ] packet sent to 0004.0004.0004.0004, status 0, tx 1, new link metric 153
+175661000 id:2 [INFO: App       ] Sending request 15 to fd00::201:1:1:1
+175661000 id:2 [INFO: RPL       ] creating hop-by-hop option
+175670600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::202:2:2:2 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+175670600 id:1 [INFO: App       ] Received request 'hello 15' from fd00::202:2:2:2
+175670600 id:1 [INFO: App       ] Sending response.
+175670600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::202:2:2:2 
+175670600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+175670600 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+175686600 id:2 [INFO: App       ] Received response 'hello 15' from fd00::201:1:1:1
+175686600 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+177047000 id:5 [INFO: App       ] Sending request 16 to fd00::201:1:1:1
+177047000 id:5 [INFO: RPL       ] creating hop-by-hop option
+177081600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::205:5:5:5 to fd00::201:1:1:1 going up, sender closer 0 (261 < 128), rank error 0, loop detected 0
+177081600 id:1 [INFO: App       ] Received request 'hello 16' from fd00::205:5:5:5
+177081600 id:1 [INFO: App       ] Sending response.
+177081600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::205:5:5:5 
+177081600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+177081600 id:5 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 132
+177096600 id:5 [INFO: App       ] Received response 'hello 16' from fd00::201:1:1:1
+177096600 id:1 [INFO: RPL       ] packet sent to 0005.0005.0005.0005, status 0, tx 1, new link metric 136
+180236000 id:5 [INFO: RPL       ] nbr: own state, addr fd00::205:5:5:5, DAG state: reachable, MOP 1 OCP 1 rank 260 max-rank 1284, dioint 17, nbr count 1 (Periodic)
+180236000 id:5 [INFO: RPL       ] nbr: fe80::201:1:1:1  128,   132 =>   260 -- 16 rbafp (last tx 0 min ago)
+180236000 id:5 [INFO: RPL       ] nbr: end of list
+180274000 id:3 [INFO: App       ] Sending request 15 to fd00::201:1:1:1
+180274000 id:3 [INFO: RPL       ] creating hop-by-hop option
+180280856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (394 < 256), rank error 0, loop detected 0
+180280856 id:3 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 137
+180322888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+180322888 id:1 [INFO: App       ] Received request 'hello 15' from fd00::203:3:3:3
+180322888 id:1 [INFO: App       ] Sending response.
+180322888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::203:3:3:3 
+180322888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+180322888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+180322888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+180348000 id:3 [INFO: RPL       ] nbr: own state, addr fd00::203:3:3:3, DAG state: reachable, MOP 1 OCP 1 rank 393 max-rank 1417, dioint 17, nbr count 2 (Periodic)
+180348000 id:3 [INFO: RPL       ] nbr: fe80::204:4:4:4  401,   224 =>   625 --  1   a   (last tx 0 min ago)
+180348000 id:3 [INFO: RPL       ] nbr: fe80::202:2:2:2  256,   137 =>   393 -- 16  bafp (last tx 0 min ago)
+180348000 id:3 [INFO: RPL       ] nbr: end of list
+180353856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+180353856 id:2 [INFO: RPL       ] SRH next hop fd00::203:3:3:3
+180353856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+180382000 id:1 [INFO: RPL       ] nbr: own state, addr fd00::201:1:1:1, DAG state: reachable, MOP 1 OCP 1 rank 128 max-rank 65535, dioint 17, nbr count 2 (Periodic)
+180382000 id:1 [INFO: RPL       ] nbr: fe80::205:5:5:5  265,   136 =>   401 -- 16   af  (last tx 0 min ago)
+180382000 id:1 [INFO: RPL       ] nbr: fe80::202:2:2:2  256,   128 =>   384 -- 16  baf  (last tx 0 min ago)
+180382000 id:1 [INFO: RPL       ] nbr: end of list
+180382000 id:1 [INFO: RPL       ] links: 5 routing links in total (Periodic)
+180382000 id:1 [INFO: RPL       ] links: fd00::201:1:1:1  (DODAG root) (lifetime: infinite)
+180382000 id:1 [INFO: RPL       ] links: fd00::205:5:5:5  to fd00::201:1:1:1 (lifetime: 1620 seconds)
+180382000 id:1 [INFO: RPL       ] links: fd00::202:2:2:2  to fd00::201:1:1:1 (lifetime: 1620 seconds)
+180382000 id:1 [INFO: RPL       ] links: fd00::203:3:3:3  to fd00::202:2:2:2 (lifetime: 1620 seconds)
+180382000 id:1 [INFO: RPL       ] links: fd00::204:4:4:4  to fd00::202:2:2:2 (lifetime: 1620 seconds)
+180382000 id:1 [INFO: RPL       ] links: end of list
+180387144 id:3 [INFO: App       ] Received response 'hello 15' from fd00::201:1:1:1
+180387144 id:2 [INFO: RPL       ] packet sent to 0003.0003.0003.0003, status 0, tx 1, new link metric 144
+180715000 id:4 [INFO: RPL       ] nbr: own state, addr fd00::204:4:4:4, DAG state: reachable, MOP 1 OCP 1 rank 399 max-rank 1423, dioint 17, nbr count 2 (Periodic)
+180715000 id:4 [INFO: RPL       ] nbr: fe80::202:2:2:2  256,   143 =>   399 -- 16  bafp (last tx 0 min ago)
+180715000 id:4 [INFO: RPL       ] nbr: fe80::203:3:3:3  398,   200 =>   598 --  2   a   (last tx 0 min ago)
+180715000 id:4 [INFO: RPL       ] nbr: end of list
+180899000 id:2 [INFO: RPL       ] nbr: own state, addr fd00::202:2:2:2, DAG state: reachable, MOP 1 OCP 1 rank 256 max-rank 1280, dioint 17, nbr count 3 (Periodic)
+180899000 id:2 [INFO: RPL       ] nbr: fe80::201:1:1:1  128,   128 =>   256 -- 16 rbafp (last tx 0 min ago)
+180899000 id:2 [INFO: RPL       ] nbr: fe80::204:4:4:4  403,   153 =>   556 -- 16   af  (last tx 0 min ago)
+180899000 id:2 [INFO: RPL       ] nbr: fe80::203:3:3:3  398,   144 =>   542 -- 16   af  (last tx 0 min ago)
+180899000 id:2 [INFO: RPL       ] nbr: end of list
+183472000 id:4 [INFO: App       ] Sending request 15 to fd00::201:1:1:1
+183472000 id:4 [INFO: RPL       ] creating hop-by-hop option
+183495856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (399 < 256), rank error 0, loop detected 0
+183495856 id:4 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 141
+183536888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+183536888 id:1 [INFO: App       ] Received request 'hello 15' from fd00::204:4:4:4
+183536888 id:1 [INFO: App       ] Sending response.
+183536888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::204:4:4:4 
+183536888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+183536888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+183536888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+183563856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+183563856 id:2 [INFO: RPL       ] SRH next hop fd00::204:4:4:4
+183563856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+183604144 id:4 [INFO: App       ] Received response 'hello 15' from fd00::201:1:1:1
+183604144 id:2 [INFO: RPL       ] packet sent to 0004.0004.0004.0004, status 0, tx 1, new link metric 150
+186252000 id:2 [INFO: App       ] Sending request 16 to fd00::201:1:1:1
+186252000 id:2 [INFO: RPL       ] creating hop-by-hop option
+186268600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::202:2:2:2 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+186268600 id:1 [INFO: App       ] Received request 'hello 16' from fd00::202:2:2:2
+186268600 id:1 [INFO: App       ] Sending response.
+186268600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::202:2:2:2 
+186268600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+186268600 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+186311600 id:2 [INFO: App       ] Received response 'hello 16' from fd00::201:1:1:1
+186311600 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+187571000 id:5 [INFO: App       ] Sending request 17 to fd00::201:1:1:1
+187571000 id:5 [INFO: RPL       ] creating hop-by-hop option
+187580600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::205:5:5:5 to fd00::201:1:1:1 going up, sender closer 0 (260 < 128), rank error 0, loop detected 0
+187580600 id:1 [INFO: App       ] Received request 'hello 17' from fd00::205:5:5:5
+187580600 id:1 [INFO: App       ] Sending response.
+187580600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::205:5:5:5 
+187580600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+187580600 id:5 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 131
+187605600 id:5 [INFO: App       ] Received response 'hello 17' from fd00::201:1:1:1
+187605600 id:1 [INFO: RPL       ] packet sent to 0005.0005.0005.0005, status 0, tx 1, new link metric 135
+189470000 id:3 [INFO: App       ] Sending request 16 to fd00::201:1:1:1
+189470000 id:3 [INFO: RPL       ] creating hop-by-hop option
+189515856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (393 < 256), rank error 0, loop detected 0
+189515856 id:3 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 136
+189539888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+189539888 id:1 [INFO: App       ] Received request 'hello 16' from fd00::203:3:3:3
+189539888 id:1 [INFO: App       ] Sending response.
+189539888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::203:3:3:3 
+189539888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+189539888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+189539888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+189554856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+189554856 id:2 [INFO: RPL       ] SRH next hop fd00::203:3:3:3
+189554856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+189599144 id:3 [INFO: App       ] Received response 'hello 16' from fd00::201:1:1:1
+189599144 id:2 [INFO: RPL       ] packet sent to 0003.0003.0003.0003, status 0, tx 1, new link metric 142
+192660000 id:4 [INFO: App       ] Sending request 16 to fd00::201:1:1:1
+192660000 id:4 [INFO: RPL       ] creating hop-by-hop option
+192695856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (397 < 256), rank error 0, loop detected 0
+192695856 id:4 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 139
+192709888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+192709888 id:1 [INFO: App       ] Received request 'hello 16' from fd00::204:4:4:4
+192709888 id:1 [INFO: App       ] Sending response.
+192709888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::204:4:4:4 
+192709888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+192709888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+192709888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+192728856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+192728856 id:2 [INFO: RPL       ] SRH next hop fd00::204:4:4:4
+192728856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+192757144 id:4 [INFO: App       ] Received response 'hello 16' from fd00::201:1:1:1
+192757144 id:2 [INFO: RPL       ] packet sent to 0004.0004.0004.0004, status 0, tx 1, new link metric 147
+193835000 id:1 [INFO: RPL       ] sending a multicast-DIO with rank 128 to ff02::1a
+193874040 id:5 [INFO: RPL       ] received a multicast-DIO from fe80::201:1:1:1, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 128
+193874040 id:5 [INFO: RPL       ] refreshing lifetime
+193874040 id:2 [INFO: RPL       ] received a multicast-DIO from fe80::201:1:1:1, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 128
+193874040 id:2 [INFO: RPL       ] refreshing lifetime
+195519000 id:2 [INFO: App       ] Sending request 17 to fd00::201:1:1:1
+195519000 id:2 [INFO: RPL       ] creating hop-by-hop option
+195559600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::202:2:2:2 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+195559600 id:1 [INFO: App       ] Received request 'hello 17' from fd00::202:2:2:2
+195559600 id:1 [INFO: App       ] Sending response.
+195559600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::202:2:2:2 
+195559600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+195559600 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+195594600 id:2 [INFO: App       ] Received response 'hello 17' from fd00::201:1:1:1
+195594600 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+197330000 id:5 [INFO: App       ] Sending request 18 to fd00::201:1:1:1
+197330000 id:5 [INFO: RPL       ] creating hop-by-hop option
+197340600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::205:5:5:5 to fd00::201:1:1:1 going up, sender closer 0 (259 < 128), rank error 0, loop detected 0
+197340600 id:1 [INFO: App       ] Received request 'hello 18' from fd00::205:5:5:5
+197340600 id:1 [INFO: App       ] Sending response.
+197340600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::205:5:5:5 
+197340600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+197340600 id:5 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 130
+197361600 id:5 [INFO: App       ] Received response 'hello 18' from fd00::201:1:1:1
+197361600 id:1 [INFO: RPL       ] packet sent to 0005.0005.0005.0005, status 0, tx 1, new link metric 134
+199870000 id:3 [INFO: App       ] Sending request 17 to fd00::201:1:1:1
+199870000 id:3 [INFO: RPL       ] creating hop-by-hop option
+199881856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (392 < 256), rank error 0, loop detected 0
+199881856 id:3 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 135
+199903888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+199903888 id:1 [INFO: App       ] Received request 'hello 17' from fd00::203:3:3:3
+199903888 id:1 [INFO: App       ] Sending response.
+199903888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::203:3:3:3 
+199903888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+199903888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+199903888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+199932856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+199932856 id:2 [INFO: RPL       ] SRH next hop fd00::203:3:3:3
+199932856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+199976144 id:3 [INFO: App       ] Received response 'hello 17' from fd00::201:1:1:1
+199976144 id:2 [INFO: RPL       ] packet sent to 0003.0003.0003.0003, status 0, tx 1, new link metric 140
+202814000 id:4 [INFO: App       ] Sending request 17 to fd00::201:1:1:1
+202814000 id:4 [INFO: RPL       ] creating hop-by-hop option
+202828856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (395 < 256), rank error 0, loop detected 0
+202828856 id:4 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 137
+202855888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+202855888 id:1 [INFO: App       ] Received request 'hello 17' from fd00::204:4:4:4
+202855888 id:1 [INFO: App       ] Sending response.
+202855888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::204:4:4:4 
+202855888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+202855888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+202855888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+202861856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+202861856 id:2 [INFO: RPL       ] SRH next hop fd00::204:4:4:4
+202861856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+202877144 id:4 [INFO: App       ] Received response 'hello 17' from fd00::201:1:1:1
+202877144 id:2 [INFO: RPL       ] packet sent to 0004.0004.0004.0004, status 0, tx 1, new link metric 145
+205283000 id:2 [INFO: App       ] Sending request 18 to fd00::201:1:1:1
+205283000 id:2 [INFO: RPL       ] creating hop-by-hop option
+205290600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::202:2:2:2 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+205290600 id:1 [INFO: App       ] Received request 'hello 18' from fd00::202:2:2:2
+205290600 id:1 [INFO: App       ] Sending response.
+205290600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::202:2:2:2 
+205290600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+205290600 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+205296600 id:2 [INFO: App       ] Received response 'hello 18' from fd00::201:1:1:1
+205296600 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+205953000 id:2 [INFO: RPL       ] no neighbor needs probing
+207451000 id:5 [INFO: App       ] Sending request 19 to fd00::201:1:1:1
+207451000 id:5 [INFO: RPL       ] creating hop-by-hop option
+207491600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::205:5:5:5 to fd00::201:1:1:1 going up, sender closer 0 (258 < 128), rank error 0, loop detected 0
+207491600 id:1 [INFO: App       ] Received request 'hello 19' from fd00::205:5:5:5
+207491600 id:1 [INFO: App       ] Sending response.
+207491600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::205:5:5:5 
+207491600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+207491600 id:5 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 129
+207497200 id:5 [INFO: App       ] Received response 'hello 19' from fd00::201:1:1:1
+207497200 id:1 [INFO: RPL       ] packet sent to 0005.0005.0005.0005, status 0, tx 1, new link metric 133
+209881000 id:3 [INFO: App       ] Sending request 18 to fd00::201:1:1:1
+209881000 id:3 [INFO: RPL       ] creating hop-by-hop option
+209902856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (391 < 256), rank error 0, loop detected 0
+209902856 id:3 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 134
+209918888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+209918888 id:1 [INFO: App       ] Received request 'hello 18' from fd00::203:3:3:3
+209918888 id:1 [INFO: App       ] Sending response.
+209918888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::203:3:3:3 
+209918888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+209918888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+209918888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+209937856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+209937856 id:2 [INFO: RPL       ] SRH next hop fd00::203:3:3:3
+209937856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+209954144 id:3 [INFO: App       ] Received response 'hello 18' from fd00::201:1:1:1
+209954144 id:2 [INFO: RPL       ] packet sent to 0003.0003.0003.0003, status 0, tx 1, new link metric 138
+213689000 id:4 [INFO: App       ] Sending request 18 to fd00::201:1:1:1
+213689000 id:4 [INFO: RPL       ] creating hop-by-hop option
+213711856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (393 < 256), rank error 0, loop detected 0
+213711856 id:4 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 136
+213722888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+213722888 id:1 [INFO: App       ] Received request 'hello 18' from fd00::204:4:4:4
+213722888 id:1 [INFO: App       ] Sending response.
+213722888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::204:4:4:4 
+213722888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+213722888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+213722888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+213732856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+213732856 id:2 [INFO: RPL       ] SRH next hop fd00::204:4:4:4
+213732856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+213749144 id:4 [INFO: App       ] Received response 'hello 18' from fd00::201:1:1:1
+213749144 id:2 [INFO: RPL       ] packet sent to 0004.0004.0004.0004, status 0, tx 1, new link metric 143
+214318000 id:2 [INFO: App       ] Sending request 19 to fd00::201:1:1:1
+214318000 id:2 [INFO: RPL       ] creating hop-by-hop option
+214362600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::202:2:2:2 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+214362600 id:1 [INFO: App       ] Received request 'hello 19' from fd00::202:2:2:2
+214362600 id:1 [INFO: App       ] Sending response.
+214362600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::202:2:2:2 
+214362600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+214362600 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+214402600 id:2 [INFO: App       ] Received response 'hello 19' from fd00::201:1:1:1
+214402600 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+217073000 id:5 [INFO: App       ] Tx/Rx/MissedTx: 20/20/0
+217073000 id:5 [INFO: App       ] Sending request 20 to fd00::201:1:1:1
+217073000 id:5 [INFO: RPL       ] creating hop-by-hop option
+217092600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::205:5:5:5 to fd00::201:1:1:1 going up, sender closer 0 (257 < 128), rank error 0, loop detected 0
+217092600 id:1 [INFO: App       ] Received request 'hello 20' from fd00::205:5:5:5
+217092600 id:1 [INFO: App       ] Sending response.
+217092600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::205:5:5:5 
+217092600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+217092600 id:5 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+217117600 id:5 [INFO: App       ] Received response 'hello 20' from fd00::201:1:1:1
+217117600 id:1 [INFO: RPL       ] packet sent to 0005.0005.0005.0005, status 0, tx 1, new link metric 132
+220803000 id:3 [INFO: App       ] Sending request 19 to fd00::201:1:1:1
+220803000 id:3 [INFO: RPL       ] creating hop-by-hop option
+220835856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (390 < 256), rank error 0, loop detected 0
+220835856 id:3 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 133
+220843888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+220843888 id:1 [INFO: App       ] Received request 'hello 19' from fd00::203:3:3:3
+220843888 id:1 [INFO: App       ] Sending response.
+220843888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::203:3:3:3 
+220843888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+220843888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+220843888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+220859856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+220859856 id:2 [INFO: RPL       ] SRH next hop fd00::203:3:3:3
+220859856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+220904144 id:3 [INFO: App       ] Received response 'hello 19' from fd00::201:1:1:1
+220904144 id:2 [INFO: RPL       ] packet sent to 0003.0003.0003.0003, status 0, tx 1, new link metric 137
+222800000 id:4 [INFO: App       ] Sending request 19 to fd00::201:1:1:1
+222800000 id:4 [INFO: RPL       ] creating hop-by-hop option
+222829856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (392 < 256), rank error 0, loop detected 0
+222829856 id:4 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 135
+222859888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+222859888 id:1 [INFO: App       ] Received request 'hello 19' from fd00::204:4:4:4
+222859888 id:1 [INFO: App       ] Sending response.
+222859888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::204:4:4:4 
+222859888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+222859888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+222859888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+222895856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+222895856 id:2 [INFO: RPL       ] SRH next hop fd00::204:4:4:4
+222895856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+222924144 id:4 [INFO: App       ] Received response 'hello 19' from fd00::201:1:1:1
+222924144 id:2 [INFO: RPL       ] packet sent to 0004.0004.0004.0004, status 0, tx 1, new link metric 141
+223481000 id:2 [INFO: App       ] Tx/Rx/MissedTx: 20/20/0
+223481000 id:2 [INFO: App       ] Sending request 20 to fd00::201:1:1:1
+223481000 id:2 [INFO: RPL       ] creating hop-by-hop option
+223487600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::202:2:2:2 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+223487600 id:1 [INFO: App       ] Received request 'hello 20' from fd00::202:2:2:2
+223487600 id:1 [INFO: App       ] Sending response.
+223487600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::202:2:2:2 
+223487600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+223487600 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+223531600 id:2 [INFO: App       ] Received response 'hello 20' from fd00::201:1:1:1
+223531600 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+227308000 id:5 [INFO: App       ] Sending request 21 to fd00::201:1:1:1
+227308000 id:5 [INFO: RPL       ] creating hop-by-hop option
+227344600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::205:5:5:5 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+227344600 id:1 [INFO: App       ] Received request 'hello 21' from fd00::205:5:5:5
+227344600 id:1 [INFO: App       ] Sending response.
+227344600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::205:5:5:5 
+227344600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+227344600 id:5 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+227353600 id:5 [INFO: App       ] Received response 'hello 21' from fd00::201:1:1:1
+227353600 id:1 [INFO: RPL       ] packet sent to 0005.0005.0005.0005, status 0, tx 1, new link metric 131
+230621000 id:3 [INFO: App       ] Tx/Rx/MissedTx: 20/20/0
+230621000 id:3 [INFO: App       ] Sending request 20 to fd00::201:1:1:1
+230621000 id:3 [INFO: RPL       ] creating hop-by-hop option
+230664856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (389 < 256), rank error 0, loop detected 0
+230664856 id:3 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 132
+230705888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+230705888 id:1 [INFO: App       ] Received request 'hello 20' from fd00::203:3:3:3
+230705888 id:1 [INFO: App       ] Sending response.
+230705888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::203:3:3:3 
+230705888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+230705888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+230705888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+230723856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+230723856 id:2 [INFO: RPL       ] SRH next hop fd00::203:3:3:3
+230723856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+230743144 id:3 [INFO: App       ] Received response 'hello 20' from fd00::201:1:1:1
+230743144 id:2 [INFO: RPL       ] packet sent to 0003.0003.0003.0003, status 0, tx 1, new link metric 136
+232237000 id:3 [INFO: RPL       ] probing fe80::204:4:4:4  last tx 1 min ago
+232237000 id:3 [INFO: RPL       ] sending a unicast-DIO with rank 388 to fe80::204:4:4:4
+232277296 id:4 [INFO: RPL       ] received a unicast-DIO from fe80::203:3:3:3, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 388
+232277296 id:3 [INFO: RPL       ] packet sent to 0004.0004.0004.0004, status 0, tx 1, new link metric 200
+232368000 id:5 [INFO: RPL       ] sending a multicast-DIO with rank 256 to ff02::1a
+232397040 id:1 [INFO: RPL       ] received a multicast-DIO from fe80::205:5:5:5, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 256
+233793000 id:4 [INFO: App       ] Tx/Rx/MissedTx: 20/20/0
+233793000 id:4 [INFO: App       ] Sending request 20 to fd00::201:1:1:1
+233793000 id:4 [INFO: RPL       ] creating hop-by-hop option
+233828856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (391 < 256), rank error 0, loop detected 0
+233828856 id:4 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 134
+233850888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+233850888 id:1 [INFO: App       ] Received request 'hello 20' from fd00::204:4:4:4
+233850888 id:1 [INFO: App       ] Sending response.
+233850888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::204:4:4:4 
+233850888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+233850888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+233850888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+233881856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+233881856 id:2 [INFO: RPL       ] SRH next hop fd00::204:4:4:4
+233881856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+233919144 id:4 [INFO: App       ] Received response 'hello 20' from fd00::201:1:1:1
+233919144 id:2 [INFO: RPL       ] packet sent to 0004.0004.0004.0004, status 0, tx 1, new link metric 139
+234346000 id:2 [INFO: App       ] Sending request 21 to fd00::201:1:1:1
+234346000 id:2 [INFO: RPL       ] creating hop-by-hop option
+234377600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::202:2:2:2 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+234377600 id:1 [INFO: App       ] Received request 'hello 21' from fd00::202:2:2:2
+234377600 id:1 [INFO: App       ] Sending response.
+234377600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::202:2:2:2 
+234377600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+234377600 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+234411600 id:2 [INFO: App       ] Received response 'hello 21' from fd00::201:1:1:1
+234411600 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+238305000 id:5 [INFO: App       ] Sending request 22 to fd00::201:1:1:1
+238305000 id:5 [INFO: RPL       ] creating hop-by-hop option
+238325600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::205:5:5:5 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+238325600 id:1 [INFO: App       ] Received request 'hello 22' from fd00::205:5:5:5
+238325600 id:1 [INFO: App       ] Sending response.
+238325600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::205:5:5:5 
+238325600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+238325600 id:5 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+238349600 id:5 [INFO: App       ] Received response 'hello 22' from fd00::201:1:1:1
+238349600 id:1 [INFO: RPL       ] packet sent to 0005.0005.0005.0005, status 0, tx 1, new link metric 130
+240204000 id:4 [INFO: RPL       ] probing fe80::203:3:3:3  last tx 1 min ago
+240204000 id:4 [INFO: RPL       ] sending a unicast-DIO with rank 390 to fe80::203:3:3:3
+240214296 id:3 [INFO: RPL       ] received a unicast-DIO from fe80::204:4:4:4, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 390
+240214296 id:4 [INFO: RPL       ] packet sent to 0003.0003.0003.0003, status 0, tx 1, new link metric 182
+240236000 id:5 [INFO: RPL       ] nbr: own state, addr fd00::205:5:5:5, DAG state: reachable, MOP 1 OCP 1 rank 256 max-rank 1280, dioint 17, nbr count 1 (Periodic)
+240236000 id:5 [INFO: RPL       ] nbr: fe80::201:1:1:1  128,   128 =>   256 -- 16 rbafp (last tx 0 min ago)
+240236000 id:5 [INFO: RPL       ] nbr: end of list
+240348000 id:3 [INFO: RPL       ] nbr: own state, addr fd00::203:3:3:3, DAG state: reachable, MOP 1 OCP 1 rank 388 max-rank 1412, dioint 17, nbr count 2 (Periodic)
+240348000 id:3 [INFO: RPL       ] nbr: fe80::204:4:4:4  390,   200 =>   590 --  2   a   (last tx 0 min ago)
+240348000 id:3 [INFO: RPL       ] nbr: fe80::202:2:2:2  256,   132 =>   388 -- 16  bafp (last tx 0 min ago)
+240348000 id:3 [INFO: RPL       ] nbr: end of list
+240382000 id:1 [INFO: RPL       ] nbr: own state, addr fd00::201:1:1:1, DAG state: reachable, MOP 1 OCP 1 rank 128 max-rank 65535, dioint 17, nbr count 2 (Periodic)
+240382000 id:1 [INFO: RPL       ] nbr: fe80::205:5:5:5  256,   130 =>   386 -- 16   af  (last tx 0 min ago)
+240382000 id:1 [INFO: RPL       ] nbr: fe80::202:2:2:2  256,   128 =>   384 -- 16  baf  (last tx 0 min ago)
+240382000 id:1 [INFO: RPL       ] nbr: end of list
+240382000 id:1 [INFO: RPL       ] links: 5 routing links in total (Periodic)
+240382000 id:1 [INFO: RPL       ] links: fd00::201:1:1:1  (DODAG root) (lifetime: infinite)
+240382000 id:1 [INFO: RPL       ] links: fd00::205:5:5:5  to fd00::201:1:1:1 (lifetime: 1560 seconds)
+240382000 id:1 [INFO: RPL       ] links: fd00::202:2:2:2  to fd00::201:1:1:1 (lifetime: 1560 seconds)
+240382000 id:1 [INFO: RPL       ] links: fd00::203:3:3:3  to fd00::202:2:2:2 (lifetime: 1560 seconds)
+240382000 id:1 [INFO: RPL       ] links: fd00::204:4:4:4  to fd00::202:2:2:2 (lifetime: 1560 seconds)
+240382000 id:1 [INFO: RPL       ] links: end of list
+240480000 id:3 [INFO: App       ] Sending request 21 to fd00::201:1:1:1
+240480000 id:3 [INFO: RPL       ] creating hop-by-hop option
+240509856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (388 < 256), rank error 0, loop detected 0
+240509856 id:3 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 131
+240551888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+240551888 id:1 [INFO: App       ] Received request 'hello 21' from fd00::203:3:3:3
+240551888 id:1 [INFO: App       ] Sending response.
+240551888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::203:3:3:3 
+240551888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+240551888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+240551888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+240580856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+240580856 id:2 [INFO: RPL       ] SRH next hop fd00::203:3:3:3
+240580856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+240587000 id:3 [INFO: App       ] Received response 'hello 21' from fd00::201:1:1:1
+240587000 id:2 [INFO: RPL       ] packet sent to 0003.0003.0003.0003, status 0, tx 1, new link metric 135
+240715000 id:4 [INFO: RPL       ] nbr: own state, addr fd00::204:4:4:4, DAG state: reachable, MOP 1 OCP 1 rank 390 max-rank 1414, dioint 17, nbr count 2 (Periodic)
+240715000 id:4 [INFO: RPL       ] nbr: fe80::202:2:2:2  256,   134 =>   390 -- 16  bafp (last tx 0 min ago)
+240715000 id:4 [INFO: RPL       ] nbr: fe80::203:3:3:3  388,   182 =>   570 --  3   a   (last tx 0 min ago)
+240715000 id:4 [INFO: RPL       ] nbr: end of list
+240899000 id:2 [INFO: RPL       ] nbr: own state, addr fd00::202:2:2:2, DAG state: reachable, MOP 1 OCP 1 rank 256 max-rank 1280, dioint 17, nbr count 3 (Periodic)
+240899000 id:2 [INFO: RPL       ] nbr: fe80::201:1:1:1  128,   128 =>   256 -- 16 rbafp (last tx 0 min ago)
+240899000 id:2 [INFO: RPL       ] nbr: fe80::204:4:4:4  403,   139 =>   542 -- 16   af  (last tx 0 min ago)
+240899000 id:2 [INFO: RPL       ] nbr: fe80::203:3:3:3  398,   135 =>   533 -- 16   af  (last tx 0 min ago)
+240899000 id:2 [INFO: RPL       ] nbr: end of list
+243525000 id:2 [INFO: App       ] Sending request 22 to fd00::201:1:1:1
+243525000 id:2 [INFO: RPL       ] creating hop-by-hop option
+243547600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::202:2:2:2 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+243547600 id:1 [INFO: App       ] Received request 'hello 22' from fd00::202:2:2:2
+243547600 id:1 [INFO: App       ] Sending response.
+243547600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::202:2:2:2 
+243547600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+243547600 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+243568600 id:2 [INFO: App       ] Received response 'hello 22' from fd00::201:1:1:1
+243568600 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+244045000 id:4 [INFO: App       ] Sending request 21 to fd00::201:1:1:1
+244045000 id:4 [INFO: RPL       ] creating hop-by-hop option
+244052856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (390 < 256), rank error 0, loop detected 0
+244052856 id:4 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 133
+244070888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+244070888 id:1 [INFO: App       ] Received request 'hello 21' from fd00::204:4:4:4
+244070888 id:1 [INFO: App       ] Sending response.
+244070888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::204:4:4:4 
+244070888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+244070888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+244070888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+244103856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+244103856 id:2 [INFO: RPL       ] SRH next hop fd00::204:4:4:4
+244103856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+244124144 id:4 [INFO: App       ] Received response 'hello 21' from fd00::201:1:1:1
+244124144 id:2 [INFO: RPL       ] packet sent to 0004.0004.0004.0004, status 0, tx 1, new link metric 137
+247539000 id:5 [INFO: App       ] Sending request 23 to fd00::201:1:1:1
+247539000 id:5 [INFO: RPL       ] creating hop-by-hop option
+247552600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::205:5:5:5 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+247552600 id:1 [INFO: App       ] Received request 'hello 23' from fd00::205:5:5:5
+247552600 id:1 [INFO: App       ] Sending response.
+247552600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::205:5:5:5 
+247552600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+247552600 id:5 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+247565600 id:5 [INFO: App       ] Received response 'hello 23' from fd00::201:1:1:1
+247565600 id:1 [INFO: RPL       ] packet sent to 0005.0005.0005.0005, status 0, tx 1, new link metric 129
+250008000 id:3 [INFO: App       ] Sending request 22 to fd00::201:1:1:1
+250008000 id:3 [INFO: RPL       ] creating hop-by-hop option
+250043856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (387 < 256), rank error 0, loop detected 0
+250043856 id:3 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 130
+250077888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+250077888 id:1 [INFO: App       ] Received request 'hello 22' from fd00::203:3:3:3
+250077888 id:1 [INFO: App       ] Sending response.
+250077888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::203:3:3:3 
+250077888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+250077888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+250077888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+250088856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+250088856 id:2 [INFO: RPL       ] SRH next hop fd00::203:3:3:3
+250088856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+250127144 id:3 [INFO: App       ] Received response 'hello 22' from fd00::201:1:1:1
+250127144 id:2 [INFO: RPL       ] packet sent to 0003.0003.0003.0003, status 0, tx 1, new link metric 134
+253268000 id:4 [INFO: App       ] Sending request 22 to fd00::201:1:1:1
+253268000 id:4 [INFO: RPL       ] creating hop-by-hop option
+253299856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (389 < 256), rank error 0, loop detected 0
+253299856 id:4 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 132
+253312888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+253312888 id:1 [INFO: App       ] Received request 'hello 22' from fd00::204:4:4:4
+253312888 id:1 [INFO: App       ] Sending response.
+253312888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::204:4:4:4 
+253312888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+253312888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+253312888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+253337856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+253337856 id:2 [INFO: RPL       ] SRH next hop fd00::204:4:4:4
+253337856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+253345144 id:4 [INFO: App       ] Received response 'hello 22' from fd00::201:1:1:1
+253345144 id:2 [INFO: RPL       ] packet sent to 0004.0004.0004.0004, status 0, tx 1, new link metric 136
+253896000 id:2 [INFO: App       ] Sending request 23 to fd00::201:1:1:1
+253896000 id:2 [INFO: RPL       ] creating hop-by-hop option
+253918600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::202:2:2:2 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+253918600 id:1 [INFO: App       ] Received request 'hello 23' from fd00::202:2:2:2
+253918600 id:1 [INFO: App       ] Sending response.
+253918600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::202:2:2:2 
+253918600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+253918600 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+253924200 id:2 [INFO: App       ] Received response 'hello 23' from fd00::201:1:1:1
+253924200 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+257755000 id:5 [INFO: App       ] Sending request 24 to fd00::201:1:1:1
+257755000 id:5 [INFO: RPL       ] creating hop-by-hop option
+257761600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::205:5:5:5 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+257761600 id:1 [INFO: App       ] Received request 'hello 24' from fd00::205:5:5:5
+257761600 id:1 [INFO: App       ] Sending response.
+257761600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::205:5:5:5 
+257761600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+257761600 id:5 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+257789600 id:5 [INFO: App       ] Received response 'hello 24' from fd00::201:1:1:1
+257789600 id:1 [INFO: RPL       ] packet sent to 0005.0005.0005.0005, status 0, tx 1, new link metric 128
+260960000 id:3 [INFO: App       ] Sending request 23 to fd00::201:1:1:1
+260960000 id:3 [INFO: RPL       ] creating hop-by-hop option
+260994856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (386 < 256), rank error 0, loop detected 0
+260994856 id:3 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 129
+261035888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+261035888 id:1 [INFO: App       ] Received request 'hello 23' from fd00::203:3:3:3
+261035888 id:1 [INFO: App       ] Sending response.
+261035888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::203:3:3:3 
+261035888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+261035888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+261035888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+261045856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+261045856 id:2 [INFO: RPL       ] SRH next hop fd00::203:3:3:3
+261045856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+261075144 id:3 [INFO: App       ] Received response 'hello 23' from fd00::201:1:1:1
+261075144 id:2 [INFO: RPL       ] packet sent to 0003.0003.0003.0003, status 0, tx 1, new link metric 133
+263357000 id:2 [INFO: App       ] Sending request 24 to fd00::201:1:1:1
+263357000 id:2 [INFO: RPL       ] creating hop-by-hop option
+263390600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::202:2:2:2 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+263390600 id:1 [INFO: App       ] Received request 'hello 24' from fd00::202:2:2:2
+263390600 id:1 [INFO: App       ] Sending response.
+263390600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::202:2:2:2 
+263390600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+263390600 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+263427600 id:2 [INFO: App       ] Received response 'hello 24' from fd00::201:1:1:1
+263427600 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+263523000 id:4 [INFO: App       ] Sending request 23 to fd00::201:1:1:1
+263523000 id:4 [INFO: RPL       ] creating hop-by-hop option
+263561856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (388 < 256), rank error 0, loop detected 0
+263561856 id:4 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 131
+263605888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+263605888 id:1 [INFO: App       ] Received request 'hello 23' from fd00::204:4:4:4
+263605888 id:1 [INFO: App       ] Sending response.
+263605888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::204:4:4:4 
+263605888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+263605888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+263605888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+263616856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+263616856 id:2 [INFO: RPL       ] SRH next hop fd00::204:4:4:4
+263616856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+263653144 id:4 [INFO: App       ] Received response 'hello 23' from fd00::201:1:1:1
+263653144 id:2 [INFO: RPL       ] packet sent to 0004.0004.0004.0004, status 0, tx 1, new link metric 135
+267164000 id:3 [INFO: RPL       ] sending a multicast-DIO with rank 385 to ff02::1a
+267179040 id:2 [INFO: RPL       ] received a multicast-DIO from fe80::203:3:3:3, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 385
+267179040 id:4 [INFO: RPL       ] received a multicast-DIO from fe80::203:3:3:3, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 385
+267676000 id:5 [INFO: App       ] Sending request 25 to fd00::201:1:1:1
+267676000 id:5 [INFO: RPL       ] creating hop-by-hop option
+267684600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::205:5:5:5 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+267684600 id:1 [INFO: App       ] Received request 'hello 25' from fd00::205:5:5:5
+267684600 id:1 [INFO: App       ] Sending response.
+267684600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::205:5:5:5 
+267684600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+267684600 id:5 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+267723600 id:5 [INFO: App       ] Received response 'hello 25' from fd00::201:1:1:1
+267723600 id:1 [INFO: RPL       ] packet sent to 0005.0005.0005.0005, status 0, tx 1, new link metric 128
+271001000 id:3 [INFO: App       ] Sending request 24 to fd00::201:1:1:1
+271001000 id:3 [INFO: RPL       ] creating hop-by-hop option
+271034856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (385 < 256), rank error 0, loop detected 0
+271034856 id:3 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+271069888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+271069888 id:1 [INFO: App       ] Received request 'hello 24' from fd00::203:3:3:3
+271069888 id:1 [INFO: App       ] Sending response.
+271069888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::203:3:3:3 
+271069888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+271069888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+271069888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+271077856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+271077856 id:2 [INFO: RPL       ] SRH next hop fd00::203:3:3:3
+271077856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+271087144 id:3 [INFO: App       ] Received response 'hello 24' from fd00::201:1:1:1
+271087144 id:2 [INFO: RPL       ] packet sent to 0003.0003.0003.0003, status 0, tx 1, new link metric 132
+273335000 id:2 [INFO: App       ] Sending request 25 to fd00::201:1:1:1
+273335000 id:2 [INFO: RPL       ] creating hop-by-hop option
+273358600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::202:2:2:2 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+273358600 id:1 [INFO: App       ] Received request 'hello 25' from fd00::202:2:2:2
+273358600 id:1 [INFO: App       ] Sending response.
+273358600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::202:2:2:2 
+273358600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+273358600 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+273402600 id:2 [INFO: App       ] Received response 'hello 25' from fd00::201:1:1:1
+273402600 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+273996000 id:4 [INFO: App       ] Sending request 24 to fd00::201:1:1:1
+273996000 id:4 [INFO: RPL       ] creating hop-by-hop option
+274006856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (387 < 256), rank error 0, loop detected 0
+274006856 id:4 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 130
+274042888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+274042888 id:1 [INFO: App       ] Received request 'hello 24' from fd00::204:4:4:4
+274042888 id:1 [INFO: App       ] Sending response.
+274042888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::204:4:4:4 
+274042888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+274042888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+274042888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+274062856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+274062856 id:2 [INFO: RPL       ] SRH next hop fd00::204:4:4:4
+274062856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+274107144 id:4 [INFO: App       ] Received response 'hello 24' from fd00::201:1:1:1
+274107144 id:2 [INFO: RPL       ] packet sent to 0004.0004.0004.0004, status 0, tx 1, new link metric 134
+277091000 id:5 [INFO: App       ] Sending request 26 to fd00::201:1:1:1
+277091000 id:5 [INFO: RPL       ] creating hop-by-hop option
+277101600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::205:5:5:5 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+277101600 id:1 [INFO: App       ] Received request 'hello 26' from fd00::205:5:5:5
+277101600 id:1 [INFO: App       ] Sending response.
+277101600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::205:5:5:5 
+277101600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+277101600 id:5 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+277146600 id:5 [INFO: App       ] Received response 'hello 26' from fd00::201:1:1:1
+277146600 id:1 [INFO: RPL       ] packet sent to 0005.0005.0005.0005, status 0, tx 1, new link metric 128
+277261000 id:5 [INFO: RPL       ] no neighbor needs probing
+280896000 id:3 [INFO: App       ] Sending request 25 to fd00::201:1:1:1
+280896000 id:3 [INFO: RPL       ] creating hop-by-hop option
+280932856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (384 < 256), rank error 0, loop detected 0
+280932856 id:3 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+280956888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+280956888 id:1 [INFO: App       ] Received request 'hello 25' from fd00::203:3:3:3
+280956888 id:1 [INFO: App       ] Sending response.
+280956888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::203:3:3:3 
+280956888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+280956888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+280956888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+280967856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+280967856 id:2 [INFO: RPL       ] SRH next hop fd00::203:3:3:3
+280967856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+281001144 id:3 [INFO: App       ] Received response 'hello 25' from fd00::201:1:1:1
+281001144 id:2 [INFO: RPL       ] packet sent to 0003.0003.0003.0003, status 0, tx 1, new link metric 131
+282074000 id:3 [INFO: RPL       ] probing fe80::204:4:4:4  last tx 0 min ago
+282074000 id:3 [INFO: RPL       ] sending a unicast-DIO with rank 384 to fe80::204:4:4:4
+282114296 id:4 [INFO: RPL       ] received a unicast-DIO from fe80::203:3:3:3, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 384
+282114296 id:3 [INFO: RPL       ] packet sent to 0004.0004.0004.0004, status 0, tx 1, new link metric 182
+283571000 id:2 [INFO: App       ] Sending request 26 to fd00::201:1:1:1
+283571000 id:2 [INFO: RPL       ] creating hop-by-hop option
+283576600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::202:2:2:2 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+283576600 id:1 [INFO: App       ] Received request 'hello 26' from fd00::202:2:2:2
+283576600 id:1 [INFO: App       ] Sending response.
+283576600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::202:2:2:2 
+283576600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+283576600 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+283582600 id:2 [INFO: App       ] Received response 'hello 26' from fd00::201:1:1:1
+283582600 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+283923000 id:4 [INFO: App       ] Sending request 25 to fd00::201:1:1:1
+283923000 id:4 [INFO: RPL       ] creating hop-by-hop option
+283933856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (386 < 256), rank error 0, loop detected 0
+283933856 id:4 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 129
+283943888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+283943888 id:1 [INFO: App       ] Received request 'hello 25' from fd00::204:4:4:4
+283943888 id:1 [INFO: App       ] Sending response.
+283943888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::204:4:4:4 
+283943888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+283943888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+283943888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+283959856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+283959856 id:2 [INFO: RPL       ] SRH next hop fd00::204:4:4:4
+283959856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+283970144 id:4 [INFO: App       ] Received response 'hello 25' from fd00::201:1:1:1
+283970144 id:2 [INFO: RPL       ] packet sent to 0004.0004.0004.0004, status 0, tx 1, new link metric 133
+284720000 id:4 [INFO: RPL       ] sending a multicast-DIO with rank 385 to ff02::1a
+284749040 id:2 [INFO: RPL       ] received a multicast-DIO from fe80::204:4:4:4, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 385
+284749040 id:3 [INFO: RPL       ] received a multicast-DIO from fe80::204:4:4:4, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 385
+285579000 id:2 [INFO: RPL       ] sending a multicast-DIO with rank 256 to ff02::1a
+285601040 id:1 [INFO: RPL       ] received a multicast-DIO from fe80::202:2:2:2, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 256
+285601040 id:3 [INFO: RPL       ] received a multicast-DIO from fe80::202:2:2:2, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 256
+285601040 id:3 [INFO: RPL       ] refreshing lifetime
+285601040 id:4 [INFO: RPL       ] received a multicast-DIO from fe80::202:2:2:2, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 256
+285601040 id:4 [INFO: RPL       ] refreshing lifetime
+286153000 id:5 [INFO: App       ] Sending request 27 to fd00::201:1:1:1
+286153000 id:5 [INFO: RPL       ] creating hop-by-hop option
+286176600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::205:5:5:5 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+286176600 id:1 [INFO: App       ] Received request 'hello 27' from fd00::205:5:5:5
+286176600 id:1 [INFO: App       ] Sending response.
+286176600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::205:5:5:5 
+286176600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+286176600 id:5 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+286183600 id:5 [INFO: App       ] Received response 'hello 27' from fd00::201:1:1:1
+286183600 id:1 [INFO: RPL       ] packet sent to 0005.0005.0005.0005, status 0, tx 1, new link metric 128
+290241000 id:3 [INFO: App       ] Sending request 26 to fd00::201:1:1:1
+290241000 id:3 [INFO: RPL       ] creating hop-by-hop option
+290268856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (384 < 256), rank error 0, loop detected 0
+290268856 id:3 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+290287888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+290287888 id:1 [INFO: App       ] Received request 'hello 26' from fd00::203:3:3:3
+290287888 id:1 [INFO: App       ] Sending response.
+290287888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::203:3:3:3 
+290287888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+290287888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+290287888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+290329856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+290329856 id:2 [INFO: RPL       ] SRH next hop fd00::203:3:3:3
+290329856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+290356144 id:3 [INFO: App       ] Received response 'hello 26' from fd00::201:1:1:1
+290356144 id:2 [INFO: RPL       ] packet sent to 0003.0003.0003.0003, status 0, tx 1, new link metric 130
+293384000 id:2 [INFO: App       ] Sending request 27 to fd00::201:1:1:1
+293384000 id:2 [INFO: RPL       ] creating hop-by-hop option
+293407600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::202:2:2:2 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+293407600 id:1 [INFO: App       ] Received request 'hello 27' from fd00::202:2:2:2
+293407600 id:1 [INFO: App       ] Sending response.
+293407600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::202:2:2:2 
+293407600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+293407600 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+293435600 id:2 [INFO: App       ] Received response 'hello 27' from fd00::201:1:1:1
+293435600 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+294025000 id:4 [INFO: App       ] Sending request 26 to fd00::201:1:1:1
+294025000 id:4 [INFO: RPL       ] creating hop-by-hop option
+294059856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (385 < 256), rank error 0, loop detected 0
+294059856 id:4 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+294078888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::204:4:4:4 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+294078888 id:1 [INFO: App       ] Received request 'hello 26' from fd00::204:4:4:4
+294078888 id:1 [INFO: App       ] Sending response.
+294078888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::204:4:4:4 
+294078888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+294078888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+294078888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+294113856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+294113856 id:2 [INFO: RPL       ] SRH next hop fd00::204:4:4:4
+294113856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+294152144 id:4 [INFO: App       ] Received response 'hello 26' from fd00::201:1:1:1
+294152144 id:2 [INFO: RPL       ] packet sent to 0004.0004.0004.0004, status 0, tx 1, new link metric 132
+296577000 id:5 [INFO: App       ] Sending request 28 to fd00::201:1:1:1
+296577000 id:5 [INFO: RPL       ] creating hop-by-hop option
+296582600 id:1 [INFO: RPL       ] ext hdr: packet from fd00::205:5:5:5 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+296582600 id:1 [INFO: App       ] Received request 'hello 28' from fd00::205:5:5:5
+296582600 id:1 [INFO: App       ] Sending response.
+296582600 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::205:5:5:5 
+296582600 id:1 [INFO: RPL       ] SRH path len: 0, ComprI 15, ComprE 15, ext len 8 (padding 0)
+296582600 id:5 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+296622600 id:5 [INFO: App       ] Received response 'hello 28' from fd00::201:1:1:1
+296622600 id:1 [INFO: RPL       ] packet sent to 0005.0005.0005.0005, status 0, tx 1, new link metric 128
+298336000 id:4 [INFO: RPL       ] probing fe80::203:3:3:3  last tx 0 min ago
+298336000 id:4 [INFO: RPL       ] sending a unicast-DIO with rank 384 to fe80::203:3:3:3
+298379296 id:3 [INFO: RPL       ] received a unicast-DIO from fe80::204:4:4:4, instance_id 0, DAG ID fd00::201:1:1:1, version 240, dtsn 240, rank 384
+298379296 id:4 [INFO: RPL       ] packet sent to 0003.0003.0003.0003, status 0, tx 1, new link metric 176
+299180000 id:2 [INFO: RPL       ] no neighbor needs probing
+299639000 id:3 [INFO: App       ] Sending request 27 to fd00::201:1:1:1
+299639000 id:3 [INFO: RPL       ] creating hop-by-hop option
+299677856 id:2 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (384 < 256), rank error 0, loop detected 0
+299677856 id:3 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+299689888 id:1 [INFO: RPL       ] ext hdr: packet from fd00::203:3:3:3 to fd00::201:1:1:1 going up, sender closer 0 (256 < 128), rank error 0, loop detected 0
+299689888 id:1 [INFO: App       ] Received request 'hello 27' from fd00::203:3:3:3
+299689888 id:1 [INFO: App       ] Sending response.
+299689888 id:1 [INFO: RPL       ] SRH creating source routing header with destination fd00::203:3:3:3 
+299689888 id:1 [INFO: RPL       ] SRH Hop fd00::202:2:2:2
+299689888 id:1 [INFO: RPL       ] SRH path len: 1, ComprI 9, ComprE 9, ext len 16 (padding 1)
+299689888 id:2 [INFO: RPL       ] packet sent to 0001.0001.0001.0001, status 0, tx 1, new link metric 128
+299721856 id:2 [INFO: RPL       ] read SRH, path len 1, segments left 1, Cmpri 9, Cmpre 9, ext len 16 (padding 1)
+299721856 id:2 [INFO: RPL       ] SRH next hop fd00::203:3:3:3
+299721856 id:1 [INFO: RPL       ] packet sent to 0002.0002.0002.0002, status 0, tx 1, new link metric 128
+299728144 id:3 [INFO: App       ] Received response 'hello 27' from fd00::201:1:1:1
+299728144 id:2 [INFO: RPL       ] packet sent to 0003.0003.0003.0003, status 0, tx 1, new link metric 129
+TEST OK
+Test ended at simulation time: 300000000
